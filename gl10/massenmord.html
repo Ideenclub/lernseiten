@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wie der NS-Staat den Massenmord an den Juden Europas organisierte</title>
+<style>
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+:root{--pe:#12394A;--pe2:#1E5468;--zi:#9C3F24;--gr:#E6EAEC;--ka:#FFFFFF;--li:#C9D2D6;--ink:#1A2328;--mut:#46545B;--hell:#F3F1EC;--rahmen:max(8vmin,44px);--barh:calc(var(--rahmen) + 58px)}
+body{margin:0;background:var(--gr);color:var(--ink);font:19px/1.55 "Gill Sans","Gill Sans MT",-apple-system,system-ui,"Segoe UI",sans-serif;padding:calc(var(--barh) + 14px) var(--rahmen) calc(var(--rahmen) + 86px)}
+h1,h2,.serif{font-family:Baskerville,"Baskerville Old Face","Libre Baskerville","Times New Roman",serif}
+header.kopf{max-width:960px;margin:0 auto 6px;padding:10px 4px 12px}
+.kw{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--zi);font-weight:600}
+h1{font-size:31px;line-height:1.18;margin:4px 0 6px;font-weight:600;color:var(--pe)}
+.kz{font-size:16px;color:var(--mut)}
+main{max-width:960px;margin:0 auto}
+/* Karteikarte mit Reiter */
+.karte{position:relative;background:var(--ka);border:1px solid var(--li);margin-top:34px;padding:22px 26px 18px}
+.reiter{position:absolute;top:-30px;left:-1px;height:30px;padding:0 16px;display:flex;align-items:center;gap:8px;background:var(--pe);color:#fff;font-size:15px;font-weight:600;letter-spacing:.06em}
+.reiter.zusatz{background:var(--zi)}
+h2{font-size:27px;line-height:1.22;margin:2px 0 14px;color:var(--pe);font-weight:600}
+p{margin:0 0 10px}.klein{font-size:16px;color:var(--mut)}
+.auftrag{font-size:19px;margin:6px 0 12px;padding-left:14px;border-left:4px solid var(--zi)}
+.q{font-weight:600;font-size:18px;margin:20px 0 8px}
+.opts{display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+button{font-family:inherit}
+.opt,.cat{min-height:48px;padding:10px 14px 10px 16px;text-align:left;border:2px solid #7D8B91;border-left-width:6px;background:#fff;color:var(--ink);font-size:17px;line-height:1.35;cursor:pointer;border-radius:2px;transition:background .15s}
+.opt:hover,.cat:hover{background:#F2F5F6}.opt:focus-visible,.cat:focus-visible,.btn:focus-visible,.nb:focus-visible{outline:3px solid var(--zi);outline-offset:2px}
+.opt:active,.cat:active{background:#E3EAED}
+.opt.sel,.cat.sel{background:var(--pe);color:#fff;border-color:var(--pe)}
+.opt.sel::before,.cat.sel::before{content:"gewählt: ";font-size:14px;font-weight:600}
+.btn{min-height:48px;padding:10px 20px;border:2px solid var(--pe);background:var(--pe);color:#fff;font-size:17px;font-weight:600;cursor:pointer;border-radius:2px;margin:4px 8px 4px 0}
+.btn:hover{background:var(--pe2)}.btn:active{transform:translateY(1px)}
+.btn.sec{background:#fff;color:var(--pe)}.btn.sec:hover{background:#EEF3F5}
+.btn.link{background:transparent;border-color:transparent;color:var(--pe);text-decoration:underline;text-underline-offset:3px}
+.btn:disabled{background:#fff;color:#5E6B71;border-color:#A9B4B9;cursor:default}
+.fb{margin:12px 0;padding:12px 16px;font-size:17px;line-height:1.45;background:#F3F4F2;border-left:6px solid}
+.fb.ok{border-color:#0B6B33}.fb.no{border-color:#B3261E}
+/* Fundstelle (fest) */
+.fund{display:flex;gap:10px;align-items:flex-start;border-left:5px solid var(--pe);padding:7px 12px;margin:12px 0;font-size:17px;background:#EEF2F3}
+/* Mappe (fest) */
+.mappe{border:2px solid var(--pe);padding:14px 16px;margin:18px 0;background:#fff}
+.mk{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--pe)}
+.mappe .mq{font-size:18px;margin:8px 0 8px}.mappe.done{border-color:#0B6B33}
+.geruest{background:var(--hell);padding:10px 14px;margin:8px 0;font-size:17px;border-left:4px solid var(--zi)}
+.muster{background:#EEF2F3;padding:12px 14px;margin-top:10px;font-size:17px}
+.krit{margin-top:8px;font-size:16px}.krit label{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}.krit input{width:24px;height:24px}
+/* Lesenachweis (fest) */
+.lesen{border:3px solid var(--ink);padding:14px 16px;margin:14px 0;background:#fff}
+.lesen .lt{display:flex;gap:10px;align-items:center;font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.lf{margin:10px 0}.lf label{display:block;font-size:17px;font-weight:600;margin-bottom:6px}
+.lrow{display:flex;gap:8px;flex-wrap:wrap}.lrow input{flex:1;min-width:200px;min-height:48px;font-size:18px;padding:8px 12px;border:2px solid #7D8B91;border-radius:2px;font-family:inherit}
+/* Steckbrief */
+.steck{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;border-top:3px solid var(--pe);margin:12px 0}
+.steck div{padding:12px 14px;border-bottom:1px solid var(--li);border-right:1px solid var(--li)}
+.steck .gross{font-family:Baskerville,"Times New Roman",serif;font-size:clamp(22px,3.2vw,30px);hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word;line-height:1.1;color:var(--pe);font-weight:600}
+.steck .ex{font-size:15px;color:var(--mut)}
+.verdeckt{border:2px dashed #7D8B91;padding:18px;text-align:center;color:var(--mut);margin:12px 0}
+/* Reihenfolge */
+.ord{display:flex;flex-direction:column;gap:8px}
+.ord .opt{display:flex;gap:12px;align-items:center}
+.ord .nr{flex:0 0 34px;height:34px;border:2px solid #7D8B91;display:inline-flex;align-items:center;justify-content:center;font-weight:700;background:#fff;color:var(--ink)}
+.ord .opt.sel::before{content:none}
+.ord .opt.sel .nr{border-color:#fff}
+.ord .opt.r{border-color:#0B6B33}.ord .opt.f{border-color:#B3261E}
+.zeitachse{margin:14px 0;overflow-x:auto}
+/* Tafel */
+.tafel{border-collapse:collapse;width:100%;margin:10px 0}
+.tafel td{border-top:1px solid var(--li);padding:10px 8px;vertical-align:top}
+.tafel .tw{font-family:Baskerville,"Times New Roman",serif;font-size:20px;color:var(--zi);width:36%}
+.tafel .tw small{display:block;font-family:"Gill Sans",system-ui,sans-serif;font-size:14px;color:var(--mut)}
+.tafel .cat{display:block;width:100%;margin:0 0 6px;font-size:16px;min-height:44px}
+.tafel tr.ok td{background:#EEF6F0}.tafel tr.no td{background:#FBEFEC}
+.klar{font-size:16px;margin-top:4px}
+@media (max-width:760px){.tafel td{display:block}.tafel .tw{width:auto;border-top:2px solid var(--pe)}}
+details{margin:6px 0}summary{cursor:pointer;min-height:48px;line-height:48px;font-weight:600;font-size:17px;color:var(--pe)}
+.tippt{padding:4px 0 10px 14px;border-left:4px solid var(--li);font-size:17px}
+.tipprow{display:flex;flex-wrap:wrap;gap:4px 18px}
+/* Häkchen */
+.hk{display:flex;align-items:center;gap:8px;margin:18px 0 4px;padding:12px 14px;background:#EEF2F3}
+.hk .sat{font-size:17px;margin-left:8px}
+/* Check und ZEIGEN (fest) */
+.checkst{border:3px solid var(--ink);padding:18px;background:#fff}
+.cklabel{display:inline-flex;align-items:center;gap:8px;background:var(--pe);color:#fff;font-weight:800;font-size:19px;letter-spacing:.08em;padding:4px 12px}
+.drei{padding-left:24px;font-size:18px}.drei li{margin:4px 0}
+.zeigen{display:grid;grid-template-columns:130px 1fr;border:3px solid var(--pe);margin:16px 0;background:#fff}
+.zeigen .zl{background:var(--pe);color:#fff;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:800;font-size:19px;letter-spacing:.06em}
+.zeigen .zr{padding:12px 16px;font-weight:700;font-size:18px}
+@media (max-width:600px){.zeigen{grid-template-columns:1fr}.zeigen .zl{padding:8px}}
+.sternerkl{background:var(--hell);padding:8px 12px;font-size:16px;display:inline-block;margin:6px 0}
+.st{color:var(--zi);letter-spacing:2px;margin-left:6px;font-size:18px}
+/* Ergebnis */
+.erg{border:2px solid var(--pe);padding:20px;background:#fff}
+.stempel{display:inline-flex;align-items:center;justify-content:center;width:84px;height:84px;border:5px double var(--ink);font:800 46px Baskerville,"Times New Roman",serif}
+.sA .stempel{border-radius:50%}.sC .stempel{border-style:dashed}.sD .stempel{border-style:dotted}
+.stz{display:flex;align-items:center;gap:18px;margin:12px 0;flex-wrap:wrap}
+.torte{display:flex;gap:22px;align-items:center;flex-wrap:wrap;margin:14px 0}
+.leg{list-style:none;padding:0;margin:0;font-size:16px}.leg li{display:flex;gap:10px;align-items:center;margin:6px 0}
+.sw{width:22px;height:22px;border:1px solid #333;flex:0 0 22px}
+.per{padding-left:0;list-style:none}.per li{padding:6px 0;border-bottom:1px solid var(--li);font-size:17px}
+.erstlink{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:10px 20px;background:var(--zi);color:#fff;font-weight:700;font-size:18px;text-decoration:none;border-radius:2px}
+.erstlink:hover{background:#7F3119}
+/* Bedienrahmen (fest) */
+#ampel{position:fixed;inset:0;border:var(--rahmen) solid #B0B5BA;pointer-events:none;z-index:9990}
+#ampel.rot{border-color:#E53935}#ampel.gruen{border-color:#0B6B33}
+#ampelbar{position:fixed;top:0;left:0;right:0;height:var(--barh);z-index:9995;display:flex;flex-direction:column;background:#B0B5BA;color:#111}
+#ampelbar.rot{background:#E53935;color:#fff}#ampelbar.gruen{background:#0B6B33;color:#fff}
+.zeile1{height:var(--rahmen);display:flex;align-items:center;gap:14px;padding:0 12px;font-weight:700}
+#kurz{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:18px}
+#zst{font-size:20px;letter-spacing:.06em;white-space:nowrap}#zst b{margin-right:.3em}
+.zeile2{height:58px;margin:0 var(--rahmen);background:#fff;color:var(--ink);display:flex;align-items:center;gap:12px;padding:0 10px;border-bottom:2px solid var(--pe)}
+.bk{min-height:46px;padding:4px 12px;display:inline-flex;align-items:center;gap:8px;border:2px solid var(--pe);background:#fff;color:var(--pe);font-weight:700;font-size:16px;cursor:pointer;border-radius:2px}
+.bk:hover{background:#EEF3F5}.bk.voll{background:var(--pe);color:#fff}
+#schritt{display:flex;flex-direction:column;gap:3px;min-width:120px;flex:1;font-size:15px;font-weight:600}
+.balken{position:relative;height:10px;background:#D7DEE1}.balken i{position:absolute;left:0;top:0;bottom:0;background:var(--pe)}
+.balken b{position:absolute;top:-4px;width:4px;height:18px;background:var(--zi)}
+#erledigt{font-size:15px;font-weight:600;white-space:nowrap}
+#hilfek{margin-left:auto}
+@media (max-width:700px){#erledigt{display:none}#schritt{min-width:80px}.bk{padding:4px 8px;font-size:15px}}
+#unten{position:fixed;left:var(--rahmen);right:var(--rahmen);bottom:var(--rahmen);z-index:9980;background:#fff;border-top:2px solid var(--pe);display:flex;align-items:center;justify-content:space-between;padding:10px 8px}
+.nb{min-height:52px;min-width:130px;padding:8px 16px;border:2px solid var(--pe);background:var(--pe);color:#fff;font-size:17px;font-weight:700;border-radius:2px;cursor:pointer}.nb:disabled{background:#fff;color:#5E6B71;border-color:#A9B4B9;cursor:default}
+#vollbild{display:none}#vollbild.zeigen{display:flex;position:fixed;inset:0;z-index:9998;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:5vmin}
+#vollbild.rot{background:#E53935;color:#fff}#vollbild.gruen{background:#0B6B33;color:#fff}
+.vsym{font:800 min(40vmin,8cm)/1 system-ui,sans-serif}.vwort{font:800 min(14vmin,3.5cm)/1.1 system-ui,sans-serif;letter-spacing:.06em}.vtxt{font-size:min(4.6vmin,26px);max-width:30em;margin:10px 0}.vinfo{font-size:18px;max-width:34em}
+.vbtn{min-height:52px;padding:10px 26px;border:3px solid #fff;background:#fff;color:#111;font:800 18px system-ui;border-radius:4px;margin-top:12px;cursor:pointer}
+.dlg{display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:9997;align-items:center;justify-content:center}.dlg.zeigen{display:flex}
+.box{background:#fff;padding:22px;max-width:560px;width:92%;max-height:80vh;overflow:auto}
+.box h3{font-family:Baskerville,"Times New Roman",serif;color:var(--pe);font-size:24px;margin:0 0 10px}
+.ul{list-style:none;padding:0;margin:0 0 12px}.ul li{border-bottom:1px solid var(--li)}
+.ueb{width:100%;min-height:48px;border:0;background:none;font-size:17px;text-align:left;color:var(--ink);cursor:pointer;padding:6px 4px;display:flex;gap:10px;align-items:center}
+.ueb:disabled{color:#5E6B71;cursor:default}.ueb .ha{width:26px;flex:0 0 26px;color:#0B6B33;font-weight:800}
+.hier{background:var(--pe);color:#fff;font-size:13px;font-weight:700;padding:2px 8px;margin-left:auto;white-space:nowrap}
+#toast{position:fixed;left:50%;bottom:calc(var(--rahmen) + 90px);transform:translateX(-50%);background:#1A2328;color:#fff;padding:12px 18px;opacity:0;pointer-events:none;z-index:9996;max-width:80vw;font-size:16px}#toast.show{opacity:1}
+.fuss{max-width:960px;margin:18px auto 0;color:var(--mut);font-size:14px}
+.hakani path{stroke-dasharray:30;stroke-dashoffset:30;animation:hz .5s ease-out forwards}@keyframes hz{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.hakani path{stroke-dashoffset:0}}
+</style></head><body>
+<header class="kopf"><div class="kw">GL 10 · Kap. 9.3 · Der Holocaust</div>
+<h1>Wie der NS-Staat den Massenmord an den Juden Europas organisierte</h1>
+<div class="kz">Du brauchst: Buch S. 295–298, GL-Mappe, Stift. Bei Fragen erst jemanden mit ✓ fragen, dann die Lehrkraft.</div></header>
+<main id="main"></main>
+<div id="speicher" class="fuss" style="display:none">Dieser Browser speichert keinen Zwischenstand. Wenn du die Seite neu lädst, beginnst du von vorn. Was in deiner GL-Mappe steht, bleibt.</div>
+<div id="unten"></div>
+<div id="ueber" class="dlg" role="dialog" aria-label="Übersicht"><div class="box" id="ueberbox"></div></div>
+<div id="frage" class="dlg"><div class="box"><p><b>Neu an diesem iPad?</b> Dann beginnst du ganz von vorn. Alle Antworten auf dieser Seite werden gelöscht. Was in deiner GL-Mappe steht, bleibt.</p><button type="button" class="btn" id="ja">Ja, von vorn beginnen</button><button type="button" class="btn sec" id="nein">Abbrechen</button></div></div>
+<div id="huerde" class="dlg"><div class="box"><p><b>Hast du Tipp 1 schon gelesen?</b></p><button type="button" class="btn sec" id="tipp1j">Erst Tipp 1 ansehen</button><button type="button" class="btn" id="hilfej">Ja, trotzdem HILFE rufen</button></div></div>
+<div id="toast" role="status"></div>
+<script>
+window.LS={id:"gl10massenmord",
+kurz:"GL 10 · Massenmord 1939–1945",
+checkFrage:"Wie organisierte der NS-Staat den Massenmord an den Juden Europas?",
+erstUrl:"https://ideenclub.github.io/lernseiten/gl10/entrechtung.html",
+stations:[
+{k:"erst",tab:"Erst fertig machen",t:"Erst fertig machen: Lernseite Entrechtung",blocks:[{type:"erst"}]},
+{k:"kopf",tab:"Mappen-Kopf",t:"Deine GL-Mappe vorbereiten",blocks:[
+ {type:"html",html:"<p>Am Dienstag ging es um die Entrechtung jüdischer Deutscher von 1933 bis 1938. Heute geht es um die Jahre ab 1939: Wie wurde aus Verfolgung ein geplanter Massenmord, und wer organisierte ihn?</p><p class='klein'>Weg durch die Seite: Aufgabe 1 → 2 → 3 → CHECK + ZEIGEN → Zusatzaufgaben 4–8 (bei 4: ZEIGEN) → Abschlussquiz. Wer schnell fertig ist: Bei den Zusatzaufgaben geht es weiter. Das Abschlussquiz erreichst du nach dem CHECK jederzeit mit dem Knopf „Weiter zum Abschlussquiz“.</p>"},
+ {type:"mappe",id:"kopf",q:"Schreib oben links das Thema: <b>Wie der NS-Staat den Massenmord an den Juden Europas organisierte</b>. Schreib oben rechts daneben das Datum. Trag das Thema auch in dein Inhaltsverzeichnis ein.",form:"Darunter kommt deine Antwort zu Aufgabe 1."},
+ {type:"neu"}]},
+{k:"a1",tab:"Aufgabe 1",nr:1,anchor:"start",t:"Eine Besprechung am 20. Januar 1942",blocks:[
+ {type:"html",html:"<div class='auftrag'>Ohne Buch. Am 20. Januar 1942 trafen sich in Berlin führende Beamte, Partei- und SS-Funktionäre zu einer Besprechung. Beantworte zuerst die Vermutungsfrage. Dann öffnet sich der Steckbrief der Besprechung.</div>"},
+ {type:"steck",id:"steck",vq:"Was vermutest du: Wie lange dauerte diese Besprechung? Eine Antwort ist richtig.",vo:["mehrere Tage","einen ganzen Tag","etwa 90 Minuten"],va:2},
+ {type:"mappe",id:"a1",q:"<b>Erkläre</b> in 1 Satz, was an dieser Besprechung auffällt. Nutze 2 Angaben aus dem Steckbrief.",geruest:"Satzgerüst: „Auffällig ist, dass … (Angabe 1) und dass … (Angabe 2).“",a:"Zum Beispiel: Auffällig ist, dass hohe Beamte in nur etwa 90 Minuten besprachen, wie die Ermordung von rund 11 Millionen Menschen organisiert werden sollte, und dass man dazu wie zu einem gewöhnlichen Termin „mit anschließendem Frühstück“ einlud. Auch richtig: Staatssekretäre aus Ministerien saßen mit am Tisch; das Protokoll wurde in 30 Ausfertigungen verschickt.",krit:["2 Angaben aus dem Steckbrief genannt","in einem ganzen Satz geschrieben"]}]},
+{k:"a2",tab:"Aufgabe 2",nr:2,t:"Vom Krieg zum Massenmord (Buch S. 297, M9 a und c)",hk:{gut:"Du kennst die Stationen des Massenmords und ihre Reihenfolge.",schwach:"Lies M9 a und M9 c noch einmal und achte auf die Jahreszahlen."},blocks:[
+ {type:"fund",wo:"Buch S. 297, M9 a",was:"Text „Erschießungen und Gettos“, Zeile 1–24 (oben auf der Seite, zwei Spalten)"},
+ {type:"html",html:"<div class='auftrag'><b>Lies</b> M9 a und trag beim Lesen die beiden Antworten ein.</div>"},
+ {type:"lesen",et:"a2",f:[
+  {q:"Welche Einheiten folgten außer der SS hinter der Front den Truppen und ermordeten die jüdische Bevölkerung? ___einheiten",ok:[["polizei"]],e:"Polizeieinheiten, zusammen mit SS-Einheiten.",h:"Lies in der linken Spalte nach, direkt nach dem Satz über den Überfall auf Polen."},
+  {q:"Mit welchem staatlichen Verkehrsunternehmen wurden Jüdinnen und Juden aus dem Reich in die Gettos deportiert?",ok:[["reichsbahn"]],e:"Mit der Reichsbahn.",h:"Lies in der rechten Spalte nach, im Satz über die Deportation aus dem Reich und aus Westeuropa."}]},
+ {type:"fund",wo:"Buch S. 297, M9 c",was:"Text „Die Vernichtungslager“, Zeile 1–13 (unten auf der Seite)"},
+ {type:"order",id:"ord",et:"a2",q:"<b>Ordne</b> die 5 Ereignisse zeitlich. Tippe sie in der richtigen Reihenfolge an, das früheste zuerst. Die Jahre findest du in M9 a und M9 c (Buch S. 297). Die Besprechung kennst du aus Aufgabe 1.",items:[
+  ["Mit dem Überfall auf Polen 1939 wird die Verfolgung der Juden radikalisiert.","1939"],
+  ["Massaker in der Schlucht von Babi Jar nahe Kiew","29./30. Sept. 1941"],
+  ["Im besetzten Polen und in Belarus entstehen Vernichtungslager.","seit Ende 1941"],
+  ["Besprechung am Wannsee in Berlin","20. Jan. 1942"],
+  ["Aufstand jüdischer Widerstandsgruppen im Warschauer Getto","1943"]],
+  e:"Die Reihenfolge zeigt: Als sich die Männer am Wannsee trafen, liefen die Massenerschießungen schon, und die ersten Vernichtungslager entstanden bereits. Am Wannsee wurde der Mord also nicht erst beschlossen. Es ging darum, wie die Behörden ihn gemeinsam weiter organisieren."},
+ {type:"mappe",id:"a2",q:"<b>Erkläre</b> in 1 Satz, was die Beteiligung von Polizei und Reichsbahn über die Organisation des Mordes zeigt. Nimm dazu deine beiden Antworten aus dem Kasten „Beim Lesen notieren“.",geruest:"Satzgerüst: „Dass neben der SS auch … und die … beteiligt waren, zeigt, dass …“",a:"Dass neben der SS auch Polizeieinheiten und die Reichsbahn beteiligt waren, zeigt, dass viele staatliche Stellen beim Massenmord zusammenarbeiteten.",krit:["Polizei und Reichsbahn genannt","in einem ganzen Satz geschrieben"]},
+ {type:"tipps",list:["Die Jahreszahlen stehen in M9 a (Babi Jar, Warschau) und in M9 c (Vernichtungslager).","Achte auf das Datum der Besprechung: 20. Januar 1942. Was war da schon geschehen?"]}]},
+{k:"a3",tab:"Aufgabe 3",nr:3,t:"Die Sprache des Protokolls (Buch S. 297, M9 b)",hk:{gut:"Du kannst die Tarnwörter des Protokolls entschlüsseln.",schwach:"Lies M9 b noch einmal und achte darauf, was mit den Menschen am Ende geschehen soll."},blocks:[
+ {type:"fund",wo:"Buch S. 297, M9 b",was:"Einleitung in Schrägschrift und Auszug aus dem Protokoll, Zeile 1–28 (Mitte der Seite)"},
+ {type:"html",html:"<div class='auftrag'><b>Lies</b> M9 b. Das Protokoll schrieb Adolf Eichmann aus dem Reichssicherheitshauptamt der SS. Es nennt den Mord nirgends beim Namen. Es benutzt Tarnwörter: Wörter, die harmlos klingen, aber etwas Schreckliches meinen.</div>"},
+ {type:"tarn",id:"tarn",et:"a3",q:"<b>Entschlüssle</b> die 4 Tarnwörter. Tippe bei jedem Tarnwort auf das Feld mit seiner wirklichen Bedeutung. Jede Bedeutung passt genau einmal. Dann tippe auf „Prüfen“.",items:[
+  ["„Endlösung der Judenfrage“","Einleitung von M9 b","Deckname für die Ermordung aller Jüdinnen und Juden in Europa"],
+  ["„Evakuierung der Juden nach dem Osten“","Zeile 4–6","Verschleppung in Gettos und Lager im besetzten Osten"],
+  ["„durch natürliche Verminderung ausfallen“","Zeile 18–20","Viele sollen durch die Zwangsarbeit zu Tode gebracht werden."],
+  ["„entsprechend behandelt werden“","Zeile 20–24","Wer die Zwangsarbeit überlebt, soll ermordet werden."]],
+  e:"So wurde der Mord auf dem Papier versteckt. Wer im Protokoll weiterliest, sieht: Am Ende sollte niemand übrig bleiben. Die Überlebenden sollten nicht „freigelassen“ werden (Zeile 25–28)."},
+ {type:"mappe",id:"a3",q:"<b>Beurteile</b> in 2 Sätzen: Verschleiern die Tarnwörter den Mord, oder verraten sie ihn trotzdem? Nimm ein Tarnwort aus der Tafel als Beispiel. Beide Antworten sind möglich, wenn du sie mit dem Protokoll begründest.",geruest:"Satzgerüst: „Das Tarnwort „…“ klingt harmlos, aber … . Deshalb verschleiert / verrät das Protokoll den Mord, weil …“",a:"Das Tarnwort „Evakuierung nach dem Osten“ klingt nach Rettung, gemeint war die Verschleppung in den Tod. Auf dem Papier verschleiert es den Mord, aber wer weiterliest, sieht, dass niemand überleben sollte („entsprechend behandelt“). Deshalb verrät das Protokoll den Mordplan trotz der Tarnwörter.",krit:["ein Tarnwort mit seiner Bedeutung genannt","ein Urteil mit „weil“ begründet"]},
+ {type:"tipps",list:["Frag dich: Wer sollte das Protokoll lesen? Was wäre, wenn es in falsche Hände gerät?","Wörter, die helfen: verschleiern, geheim halten, harmlos klingen, Verwaltung, Beweise"]}]},
+{k:"check",tab:"CHECK + ZEIGEN",t:"CHECK",blocks:[{type:"check",
+ form:"Schreib 1 Satz in deine GL-Mappe: <b>Wie organisierte der NS-Staat den Massenmord an den Juden Europas?</b>",
+ geruest:"Satzgerüst: „Der NS-Staat organisierte den Massenmord, indem … ihn gemeinsam planten und … die Menschen in … brachten.“",
+ diag:[[{q:"Wozu diente die Besprechung am Wannsee am 20. Januar 1942?",o:["Die beteiligten Stellen stimmten ab, wie sie den schon begonnenen Massenmord gemeinsam organisieren.","Bei dieser Besprechung wurde der Massenmord an den Juden beschlossen.","Dort wurde die Auswanderung der Juden nach Amerika geplant."],h:"Der Mord war schon beschlossen und lief bereits: Babi Jar und die ersten Vernichtungslager liegen vor dem 20. Januar 1942 (Aufgabe 2). Am Wannsee ging es um die Zusammenarbeit der Behörden."},
+  {q:"Was war schon geschehen, als sich die Männer am Wannsee trafen?",o:["Massenerschießungen wie in Babi Jar, und die ersten Vernichtungslager entstanden.","Noch nichts, die Morde begannen erst danach.","Nur Boykotte von Geschäften wie 1933."],h:"Nein: Massenerschießungen wie in Babi Jar (Sept. 1941) gab es schon, und die ersten Vernichtungslager entstanden. Sieh dir in Aufgabe 2 die Reihenfolge an."}],
+ [{q:"Was bedeutet „Evakuierung nach dem Osten“ im Protokoll?",o:["Verschleppung in Gettos und Lager, wo die Menschen ermordet werden sollten","Rettung der Menschen vor dem Krieg","freiwillige Auswanderung in ein anderes Land"],h:"„Evakuierung“ klang nach Rettung, gemeint war Verschleppung in den Tod. Sieh dir in Aufgabe 3 die Tafel der Tarnwörter an."},
+  {q:"Warum benutzte das Protokoll Tarnwörter?",o:["um den Mord auf dem Papier zu verschleiern","weil die Verfasser selbst nicht wussten, was geplant war","weil es nur um Arbeit ging"],h:"Die Verfasser wussten genau, was geplant war. Die Tarnwörter sollten den Mord auf dem Papier verschleiern (Aufgabe 3)."}],
+ [{q:"Wer war an der Durchführung beteiligt?",o:["viele staatliche Stellen: Ministerien, SS und Polizei, auch die Reichsbahn","nur eine kleine Gruppe von SS-Männern, ohne dass Behörden davon wussten","nur Hitler persönlich"],h:"Nicht nur die SS war beteiligt: auch Ministerien, Polizei und die Reichsbahn. Lies deine Antworten im Kasten „Beim Lesen notieren“ in Aufgabe 2."},
+  {q:"Was zeigt die Rolle der Reichsbahn?",o:["Auch eine ganz normale staatliche Einrichtung half beim Massenmord mit.","Die Reichsbahn wusste nicht, wen sie transportierte.","Die Reichsbahn hatte mit der Verfolgung nichts zu tun."],h:"Die Reichsbahn deportierte die Menschen planmäßig in die Gettos (M9 a, Buch S. 297). Sie war ein Teil des staatlich organisierten Mordes."}]]}]},
+{k:"z4",tab:"Zusatzaufgabe 4",nr:4,z:true,stern:2,t:"Warum der Holocaust als beispielloses Verbrechen gilt",blocks:[
+ {type:"zkopf"},
+ {type:"fund",wo:"Buch S. 298",was:"Kasten „# Holocaust, Shoa“ (Mitte der Seite) und Aufgabe 3 (unten)"},
+ {type:"mappe",id:"z4",q:"<b>Erkläre</b> in 6–8 Sätzen, warum der Holocaust als beispielloses Verbrechen gilt. Nutze dazu 3 Merkmale: 1. staatlich organisiert (Aufgabe 2 und 3), 2. fabrikmäßig in Vernichtungslagern (M9 c), 3. gegen alle Jüdinnen und Juden in ganz Europa gerichtet (Steckbrief in Aufgabe 1). Nutze auch das Wort „Zivilisationsbruch“ aus dem Kasten. Schreibe in ganzen Sätzen.",geruest:"Du kannst so beginnen: „Der Holocaust gilt als beispiellos, weil der Staat selbst … . Ein Beispiel dafür ist …“",a:"Muss-Punkte: staatlich organisiert (Ministerien, SS, Polizei, Reichsbahn, Besprechung am Wannsee) · fabrikmäßig: Vernichtungslager wie Auschwitz-Birkenau, Treblinka · Ziel: alle Juden Europas, im Protokoll rund 11 Millionen genannt · Begriff aus dem Buch: Zivilisationsbruch.",krit:["alle 3 Merkmale mit je einem Beispiel","in ganzen Sätzen geschrieben"]},
+ {type:"zeigen2",nr:4}]},
+{k:"z5",tab:"Zusatzaufgabe 5",nr:5,z:true,stern:1,t:"Zwei Lebenswege weitergeführt (Buch S. 295, M7)",blocks:[
+ {type:"fund",wo:"Buch S. 295, M7",was:"Texte über Dr. Rudolf Loewenstein (oben) und Rosa Rosenthal (unten)"},
+ {type:"assign",id:"z5as",q:"Tippe bei jeder Person auf das Feld, das zeigt, wohin sie 1942 deportiert wurde. Zwei Felder sind richtig, eins bleibt übrig.",items:[["Dr. Rudolf Loewenstein aus Essen-Steele (April 1942)","Durchgangslager Izbica im besetzten Polen"],["Rosa Rosenthal, nach ihrer Flucht in die Niederlande (September 1942)","Vernichtungslager Auschwitz-Birkenau"]],cats:["Durchgangslager Izbica im besetzten Polen","Vernichtungslager Auschwitz-Birkenau","Getto in Warschau"],e:"Beide Wege zeigen die Deportation aus dem Reich und aus einem besetzten Land im Westen, von der M9 a erzählt."},
+ {type:"mappe",id:"z5",q:"<b>Schreib</b> 2 Sätze in deine GL-Mappe: je einen zu Rudolf Loewenstein und zu Rosa Rosenthal. Was zeigt ihr Weg über die Organisation des Massenmords? Schreibe in ganzen Sätzen.",geruest:"Satzgerüst: „… wurde 1942 aus … nach … deportiert. Das zeigt, dass …“",a:"Rudolf Loewenstein, Arzt aus Essen-Steele, wurde im April 1942 mit seiner Familie nach Izbica deportiert; vermutlich wurde die Familie dort ermordet. Rosa Rosenthal wurde im September 1942 aus den besetzten Niederlanden nach Auschwitz-Birkenau deportiert und sofort nach der Ankunft ermordet. Das zeigt, dass die Deportationen aus ganz Europa geplant und organisiert waren.",krit:["beide Personen mit Jahr und Ort","in ganzen Sätzen geschrieben"]}]},
+{k:"z6",tab:"Zusatzaufgabe 6",nr:6,z:true,stern:2,t:"Ein Foto als Beweis (Buch S. 298, Foto oben)",blocks:[
+ {type:"fund",wo:"Buch S. 298",was:"Foto „Aussortierung“, Mai 1944, mit Bildunterschrift (oben auf der Seite), dazu M9 c auf S. 297"},
+ {type:"mappe",id:"z6",q:"<b>Beschreibe</b> in 2 Sätzen, was das Foto zeigt. <b>Erkläre</b> dann in 2 Sätzen mit M9 c, was an der „Rampe“ mit den Menschen geschah (Buch S. 298, Aufgabe 2 e). Schreibe in ganzen Sätzen.",geruest:"Satzgerüst: „Auf dem Foto sieht man … . Im Vordergrund … . Laut M9 c wurden an der Rampe …“",a:"Das Foto zeigt eine große Gruppe ungarischer Jüdinnen und Juden an der Rampe von Auschwitz-Birkenau im Mai 1944, davor stehen SS-Männer. Laut M9 c teilte die SS die Ankommenden an der Rampe ein: Wer als „arbeitsfähig“ galt, musste Zwangsarbeit leisten. Wer als „arbeitsuntauglich“ eingestuft wurde, wurde sofort ermordet.",krit:["Foto beschrieben (wer, wo, wann)","Einteilung an der Rampe mit M9 c erklärt"]}]},
+{k:"z7",tab:"Zusatzaufgabe 7",nr:7,z:true,stern:3,t:"Ein Beweisstück trotz Tarnwörtern",blocks:[
+ {type:"html",html:"<p>Das Protokoll war streng geheim. Es gab 30 Ausfertigungen. Erhalten ist die 16. Ausfertigung; sie liegt heute im Politischen Archiv des Auswärtigen Amts in Berlin. Adolf Eichmann sagte später als Angeklagter in Jerusalem aus, bei der Besprechung sei offen vom Töten gesprochen worden; diese Worte habe er im Protokoll weglassen müssen. Bedenke: Als Angeklagter wollte Eichmann vor allem seine eigene Schuld kleinreden.</p>"},
+ {type:"mappe",id:"z7",q:"<b>Beurteile</b> in 4–5 Sätzen: Warum ist das Protokoll trotz der Tarnwörter ein Beweis für den geplanten Massenmord? Nutze 2 Stellen aus M9 b (Buch S. 297) und eine Angabe aus dem Text oben. Schreibe in ganzen Sätzen.",geruest:"Du kannst so beginnen: „Das Protokoll ist ein Beweis, weil schon das Wort … zeigt, dass … . Außerdem steht in Zeile …“",a:"Muss-Punkte: „Endlösung der Judenfrage“ und „entsprechend behandelt“ zeigen im Zusammenhang, dass am Ende niemand überleben sollte (Zeile 20–28) · die Zahl von rund 11 Millionen zeigt das Ziel: ganz Europa · Eichmanns spätere Aussage bestätigt, dass offen vom Töten gesprochen wurde · Urteil: Das Protokoll ist ein eindeutiger Beweis.",krit:["2 Stellen aus M9 b genutzt","ein klares Urteil im letzten Satz"]}]},
+{k:"z8",tab:"Zusatzaufgabe 8",nr:8,z:true,stern:2,t:"Quizfragen für die Klasse",blocks:[
+ {type:"mappe",id:"z8",q:"<b>Schreib</b> 5 Quizfragen mit Lösung zu Buch S. 297–298 in deine GL-Mappe. Mindestens 2 Fragen fragen nach einem Zusammenhang (warum? was folgte daraus?). Schreibe in ganzen Sätzen.",geruest:"Beispiel (anderes Thema): „Warum verloren jüdische Geschäftsleute ab dem 1. April 1933 Kundschaft? – Weil SA und SS beim Boykott Kunden von jüdischen Geschäften fernhielten.“",a:"Fertig? Tausche deine Fragen mit jemandem, der auch fertig ist, und beantwortet sie gegenseitig.",krit:["5 Fragen mit Lösung","2 Warum-Fragen"]}]},
+{k:"quiz",tab:"Abschlussquiz",t:"Abschlussquiz",quiz:true,blocks:[
+ {type:"html",html:"<p>6 Fragen. Je Frage ist genau eine Antwort richtig. Danach siehst du dein Ergebnis.</p>"},
+ {type:"mc",id:"q1",et:"quiz",q:"Wo ermordeten SS-Sonderkommandos am 29. und 30. September 1941 mehr als 30.000 Juden?",o:["in der Schlucht von Babi Jar nahe Kiew","im Warschauer Getto","in Berlin-Wannsee"],a:0,w:{1:"Nein. Im Warschauer Getto gab es 1943 den Aufstand. Das Massaker geschah in Babi Jar nahe Kiew (M9 a).",2:"Nein. Am Wannsee fand 1942 die Besprechung statt. Das Massaker geschah in Babi Jar nahe Kiew (M9 a)."},e:"Das Massaker von Babi Jar steht in M9 a (Buch S. 297)."},
+ {type:"mc",id:"q2",et:"quiz",q:"Was war die „Endlösung der Judenfrage“?",o:["ein Deckname für die Ermordung aller Jüdinnen und Juden in Europa","ein Plan für die Auswanderung","ein Gesetz von 1935"],a:0,w:{1:"Nein. Das Wort klingt nach Auswanderung, gemeint war Mord (Aufgabe 3).",2:"Nein. 1935 kamen die „Nürnberger Gesetze“. Die „Endlösung“ war ein Deckname für Mord (Aufgabe 3)."},e:"Das Buch nennt es einen Decknamen für den geplanten Massenmord (S. 297, M9 b)."},
+ {type:"mc",id:"q3",et:"quiz",q:"Wo entstanden seit Ende 1941 die Vernichtungslager?",o:["im besetzten Polen und in Belarus","in Berlin und Hamburg","in den Niederlanden"],a:0,w:{1:"Nein. Die Vernichtungslager lagen im besetzten Polen und in Belarus (M9 c, Zeile 1–3).",2:"Nein. Die Vernichtungslager lagen im besetzten Polen und in Belarus (M9 c, Zeile 1–3)."},e:"Zum Beispiel Belzec, Sobibór, Treblinka, Chelmno, Majdanek und Auschwitz-Birkenau (M9 c)."},
+ {type:"mc",id:"q4",et:"quiz",q:"Wer schrieb das Protokoll der Besprechung am Wannsee?",o:["Adolf Eichmann","Reinhard Heydrich","Adolf Hitler"],a:0,w:{1:"Nein. Heydrich lud ein und leitete die Besprechung, das Protokoll schrieb Eichmann.",2:"Nein. Hitler war bei der Besprechung nicht dabei; das Protokoll schrieb Eichmann."},e:"Adolf Eichmann aus dem Reichssicherheitshauptamt der SS führte das Protokoll."},
+ {type:"mc",id:"q5",et:"quiz",q:"Was geschah 1943 im Warschauer Getto?",o:["Jüdische Widerstandsgruppen wagten einen Aufstand, der grausam niedergeschlagen wurde.","Das Getto wurde freiwillig aufgelöst.","Die Bewohner durften auswandern."],a:0,w:{1:"Nein. Die Menschen waren im Getto eingesperrt. 1943 wagten jüdische Widerstandsgruppen einen Aufstand, er wurde grausam niedergeschlagen (M9 a, Ende).",2:"Nein. Die Menschen waren im Getto eingesperrt. 1943 wagten jüdische Widerstandsgruppen einen Aufstand, er wurde grausam niedergeschlagen (M9 a, Ende)."},e:"So steht es am Ende von M9 a."},
+ {type:"mc",id:"q6",et:"quiz",q:"Warum heißt es, der NS-Staat habe den Massenmord „organisiert“?",o:["Viele staatliche Stellen planten ihn gemeinsam und führten ihn arbeitsteilig aus, von Ministerien bis zur Reichsbahn.","Einzelne Täter handelten auf eigene Faust.","Der Mord geschah zufällig im Chaos des Krieges."],a:0,w:{1:"Nein. Es waren keine Einzeltäter: Ministerien, SS, Polizei und Reichsbahn arbeiteten zusammen.",2:"Nein. Die Besprechung am Wannsee und die Deportationen zeigen das Gegenteil von Zufall."},e:"Planung, Deportation mit der Reichsbahn und Vernichtungslager zeigen einen staatlich organisierten Massenmord."},
+ {type:"result"}]}
+],
+etappen:[{k:"a2",n:"Aufgabe 2",wo:"Buch S. 297, M9 a und c"},{k:"a3",n:"Aufgabe 3",wo:"Buch S. 297, M9 b"},{k:"quiz",n:"Abschlussquiz",wo:"Aufgabe 2 und 3"}]
+};
+</script>
+<script>(function(){
+"use strict";
+var C=window.LS,KEY="ls_"+C.id,S,ST=C.stations,CHK=ST.map(function(s){return s.k;}).indexOf("check"),QZ=ST.length-1;
+function fresh(){return {st:0,t:Date.now(),ans:{},first:{},inp:{},mappe:{},krit:{},seen:{},done:{},check:{state:"weiss",tries:0,done:false,satz:0},help:false,full:null,gezeigt:{},vorh:{}};}
+var nav="navigate";try{var e=performance.getEntriesByType("navigation")[0];if(e)nav=e.type;else if(performance.navigation)nav=["navigate","reload","back_forward"][performance.navigation.type]||"navigate";}catch(x){}
+var store=true;
+try{if(nav==="navigate")sessionStorage.removeItem(KEY);var r=sessionStorage.getItem(KEY);S=r?JSON.parse(r):fresh();if(!S.t||Date.now()-S.t>3*3600*1000)S=fresh();}catch(x){store=false;S=fresh();}
+function save(){S.t=Date.now();if(!store)return;try{sessionStorage.setItem(KEY,JSON.stringify(S));}catch(x){}}
+function $(s,el){return (el||document).querySelector(s);}
+function h(tag,a,html){var el=document.createElement(tag);if(a)for(var k in a){if(k==="cls")el.className=a[k];else if(k.slice(0,2)==="on")el.addEventListener(k.slice(2),a[k]);else if(a[k]!=null)el.setAttribute(k,a[k]);}if(html!=null)el.innerHTML=html;return el;}
+function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+var MAPPE='<svg width="30" height="26" viewBox="0 0 30 26" aria-hidden="true"><path d="M2 6h9l2 3h15v15H2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M16 21l8-8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>';
+var BUCH='<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5c3-1.4 6-1.4 9 0v15c-3-1.4-6-1.4-9 0zM12 5c3-1.4 6-1.4 9 0v15c-3-1.4-6-1.4-9 0z" fill="none" stroke="#12394A" stroke-width="1.8" stroke-linejoin="round"/></svg>';
+var HAND='<svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12V5.2a1.4 1.4 0 0 1 2.8 0V11m0-6.8V4a1.4 1.4 0 0 1 2.8 0v7m0-6a1.4 1.4 0 0 1 2.8 0v6.5m0-3.5a1.4 1.4 0 0 1 2.8 0v6.3c0 4-2.7 7.2-6.6 7.2-2.3 0-3.7-.8-5.1-2.6l-3.1-4c-.6-.8-.4-1.8.4-2.3.7-.4 1.6-.3 2.2.4L8 15.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+var HAKEN='<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5L19.5 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+var WEG='<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="19" cy="19" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7.4 5H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h7.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+function kreis(on,ani){return '<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true" class="'+(ani&&on?"hakani":"")+'"><circle cx="15" cy="15" r="13" fill="'+(on?"#0B6B33":"none")+'" stroke="'+(on?"#0B6B33":"#46545B")+'" stroke-width="2"/>'+(on?'<path d="M9 15.5l4 4 8-9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>':'')+'</svg>';}
+function toast(t){var x=$("#toast");x.textContent=t;x.className="show";clearTimeout(toast.t);toast.t=setTimeout(function(){x.className="";},3200);}
+/* ---------- Ampelrahmen (fest) ---------- */
+var amp=h("div",{id:"ampel"});document.body.appendChild(amp);
+var bar=h("div",{id:"ampelbar"});document.body.appendChild(bar);
+bar.innerHTML='<div class="zeile1"><span id="zst" aria-live="polite"></span><span id="kurz"></span></div><div class="zeile2"><button type="button" class="bk voll" id="ueberk">'+WEG+'Übersicht</button><div id="schritt"><span id="stxt"></span><span class="balken"><i id="sbal"></i><b id="smark" title="CHECK"></b></span></div><span id="erledigt"></span><button type="button" class="bk" id="hilfek">Ich brauche Hilfe</button></div>';
+$("#kurz").textContent=C.kurz;
+var full=h("div",{id:"vollbild",role:"dialog"});document.body.appendChild(full);
+function state(){var st=S.check.state;if(S.help||st==="rot")return "rot";if(st==="gruen")return "gruen";return "weiss";}
+function ampel(){var z=state();amp.className=z;bar.className=z;
+ $("#zst").innerHTML=z==="rot"?"<b>?</b> HILFE":(z==="gruen"?"<b>✓</b> FERTIG":"<b>•••</b> ARBEITE");
+ $("#hilfek").textContent=S.help?"Hilfe erledigt":"Ich brauche Hilfe";
+ if(S.full&&S.full===z&&z!=="weiss"){full.className="zeigen "+z;full.innerHTML='<div class="vsym">'+(z==="rot"?"?":"✓")+'</div><div class="vwort">'+(z==="rot"?"HILFE":"FERTIG")+'</div><p class="vtxt">'+(z==="rot"?"Arbeite leise an der nächsten Aufgabe weiter, bis ich da bin.":"Check geschafft. Arbeite weiter.")+'</p><p class="vinfo" id="vinfo"></p><button type="button" class="vbtn" id="verkl">Verkleinern</button>';
+  $("#verkl").addEventListener("click",function(ev){ev.stopPropagation();S.full=null;save();ampel();});
+  full.onclick=function(){$("#vinfo").textContent="Check-Frage: "+C.checkFrage+" · Mein Satz steht in der GL-Mappe.";};}
+ else{full.className="";full.innerHTML="";}}
+function vollbild(z){S.full=z;save();ampel();}
+$("#hilfek").addEventListener("click",function(){if(S.help){S.help=false;S.full=null;save();ampel();return;}$("#huerde").className="dlg zeigen";});
+$("#tipp1j").addEventListener("click",function(){$("#huerde").className="dlg";var t=document.querySelector("details.tp");if(t){t.open=true;t.scrollIntoView({block:"center"});}else toast("Auf diesem Bildschirm gibt es keinen Tipp. Lies den Auftrag noch einmal.");});
+$("#hilfej").addEventListener("click",function(){$("#huerde").className="dlg";S.help=true;save();vollbild("rot");});
+function lock(){try{if(navigator.wakeLock&&document.visibilityState==="visible")navigator.wakeLock.request("screen").catch(function(){});}catch(x){}}
+document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")lock();});lock();
+/* ---------- Aufgaben zählen (sachliche Fassung) ---------- */
+var UNITS=[];ST.forEach(function(s,i){(s.blocks||[]).forEach(function(b){if(b.type==="mappe")UNITS.push({s:i,id:"m_"+b.id,kind:"mappe"});else if(b.type==="lesen")b.f.forEach(function(f,fi){UNITS.push({s:i,id:"l_"+fi,kind:"buch"});});else if(["mc","assign","order","tarn","steck"].indexOf(b.type)>=0)UNITS.push({s:i,id:b.type==="steck"?"v_"+b.id:b.id,kind:"auf"});else if(b.type==="check")UNITS.push({s:i,id:"chk",kind:"auf"});});});
+function unitDone(u){if(u.kind==="mappe")return !!S.mappe[u.id.slice(2)];if(u.kind==="buch")return !!(S.ans[u.id]&&S.ans[u.id].p);if(u.id==="chk")return S.check.done;if(u.id.slice(0,2)==="v_")return S.vorh[u.id.slice(2)]!=null;return !!S.ans[u.id];}
+function stationOk(i){var s=ST[i];if(s.k==="erst")return !!S.done.erst;var ok=true;UNITS.forEach(function(u){if(u.s===i&&!unitDone(u))ok=false;});return ok&&!!S.seen[i];}
+function leisten(){var n=ST.length,dn=0;for(var i=0;i<n;i++)if(stationOk(i))dn++;
+ $("#stxt").textContent="Schritt "+(S.st+1)+" von "+n;$("#sbal").style.width=Math.round(dn/n*100)+"%";$("#smark").style.left="calc("+((CHK+1)/n*100)+"% - 2px)";
+ var e=UNITS.filter(unitDone).length;$("#erledigt").textContent="Erledigt: "+e+" von "+UNITS.length+" Aufgaben";}
+/* ---------- Navigation ---------- */
+function unlocked(i){if(i<=CHK)return true;return S.check.done;}
+function blockReason(i){var s=ST[i];var m=null;UNITS.forEach(function(u){if(m||u.s!==i||unitDone(u))return;if(u.kind==="mappe")m="Erst den Auftrag für deine GL-Mappe erledigen und „Steht in meiner GL-Mappe“ tippen.";else if(u.kind==="buch")m="Erst die Fragen im Kasten „Beim Lesen notieren“ richtig beantworten. Du brauchst dazu das Buch.";else if(u.id==="chk")m="Erst den Check machen: Satz in deine GL-Mappe, dann 3 Fragen.";else m="Erst alle Aufgaben auf diesem Bildschirm bearbeiten und „Prüfen“ tippen.";});
+ if(!m&&s.k==="erst"&&!S.done.erst)m="Tippe unten im Kasten auf „Fertig oder schon erledigt“.";return m;}
+function nextOpen(){for(var i=0;i<ST.length;i++){if(!stationOk(i))return i;}return ST.length-1;}
+function go(i){S.st=i;S.seen[i]=1;save();render();window.scrollTo(0,0);}
+function weiter(){if(S.st>=QZ)return;if(ST[S.st].z){go(S.st+1);return;}var m=blockReason(S.st);if(m){toast(m);return;}if(!unlocked(S.st+1)){toast("Erst den Check machen.");return;}go(S.st+1);}
+function unten(){var u=$("#unten");u.innerHTML="";var z=h("button",{type:"button",cls:"nb"},"← Zurück");z.disabled=S.st===0;z.addEventListener("click",function(){if(S.st>0)go(S.st-1);});
+ var w=h("button",{type:"button",cls:"nb"},"Weiter →");w.disabled=S.st>=QZ;w.addEventListener("click",weiter);u.appendChild(z);u.appendChild(w);}
+function uebersicht(){var b=$("#ueberbox");b.innerHTML='<h3>Übersicht</h3><p class="klein">✓ = erledigt. Du kannst zu erledigten Stationen zurückspringen.</p>';var ul=h("ul",{cls:"ul"});var no=nextOpen();
+ ST.forEach(function(s,i){var ok=stationOk(i);var erreichbar=(i<=no||ok||S.seen[i]||(i>CHK&&S.check.done))&&unlocked(i);var li=h("li");
+  var label=(s.z?"Zusatzaufgaben für Schnelle · ":"")+s.tab+(s.stern?' <span class="st" aria-label="'+s.stern+' Sterne">'+"★".repeat(s.stern)+'</span>':"")+(s.k==="z4"?" (mit ZEIGEN)":"");
+  var bt=h("button",{type:"button",cls:"ueb"},'<span class="ha">'+(ok?"✓":"")+'</span><span>'+label+(erreichbar?"":" <span class='klein'>(öffnet sich später)</span>")+'</span>'+(i===S.st?'<span class="hier">Du bist hier</span>':''));
+  bt.disabled=!erreichbar;bt.addEventListener("click",function(){$("#ueber").className="dlg";go(i);});li.appendChild(bt);ul.appendChild(li);});
+ b.appendChild(ul);var nb=h("button",{type:"button",cls:"btn sec"},"Neu an diesem iPad?");nb.addEventListener("click",function(){$("#ueber").className="dlg";$("#frage").className="dlg zeigen";});b.appendChild(nb);
+ var cl=h("button",{type:"button",cls:"btn"},"Schließen");cl.addEventListener("click",function(){$("#ueber").className="dlg";});b.appendChild(cl);$("#ueber").className="dlg zeigen";}
+$("#ueberk").addEventListener("click",uebersicht);
+var hkUpd=null;
+function render(){var s=ST[S.st];S.seen[S.st]=1;var m=$("#main");m.innerHTML="";var sec=h("section",{cls:"karte",id:s.anchor||null});
+ sec.appendChild(h("div",{cls:"reiter"+(s.z?" zusatz":"")},s.z?"Zusatzaufgabe "+s.nr:(s.k==="check"?HAKEN+"CHECK + ZEIGEN":s.tab)));
+ sec.appendChild(h("h2",null,(s.nr?s.nr+" · ":"")+s.t+(s.stern?' <span class="st" aria-label="'+s.stern+' Sterne">'+"★".repeat(s.stern)+'</span>':"")));
+ hkUpd=null;(s.blocks||[]).forEach(function(b,bi){sec.appendChild(block(b,s,bi));});
+ if(s.hk)sec.appendChild(hkBox(s));
+ if(s.z){var wq=h("button",{type:"button",cls:"btn sec",style:"margin-top:14px"},"Weiter zum Abschlussquiz");wq.addEventListener("click",function(){go(QZ);});sec.appendChild(wq);}
+ m.appendChild(sec);ampel();unten();leisten();save();}
+function upd(){leisten();if(hkUpd)hkUpd();save();}
+
+function etW(et){var p=0,mx=0;Object.keys(S.first).forEach(function(k){var f=S.first[k];if(f.e===et){p+=f.p;mx+=f.m;}});return [p,mx];}
+function etMax(et){var mx=0;ST.forEach(function(s){(s.blocks||[]).forEach(function(b){if(b.et!==et)return;if(b.type==="lesen")mx+=b.f.length;else if(b.type==="mc")mx+=1;else if(b.type==="order")mx+=1;else if(b.items)mx+=b.items.length;});});return mx;}
+function haken(et){var v=etW(et),mx=etMax(et);if(v[1]<mx)return null;var r=v[0]/mx;return r>=1?3:r>=.75?2:r>=.4?1:0;}
+function hkBox(s){var w=h("div");var last=-1;hkUpd=function(){var n=haken(s.k);if(n==null){w.innerHTML="";return;}var t=n===3?s.hk.gut:(n>=1?s.hk.gut+" "+s.hk.schwach:s.hk.schwach);w.innerHTML='<div class="hk" aria-label="'+n+' von 3 Häkchen">'+kreis(n>0,last!==n)+kreis(n>1,last!==n)+kreis(n>2,last!==n)+'<span class="sat">'+t+'</span></div>';last=n;};hkUpd();return w;}
+/* ---------- Bausteine ---------- */
+function block(b,s,bi){var w=h("div");var t=b.type;
+ if(t==="html"){w.innerHTML=b.html;return w;}
+ if(t==="fund"){w.className="fund";w.innerHTML=BUCH+'<span><b>'+b.wo+'</b> · '+b.was+'</span>';return w;}
+ if(t==="mappe")return mappe(b,w);
+ if(t==="tipps"){var r=h("div",{cls:"tipprow"});b.list.forEach(function(x,i){r.appendChild(h("details",{cls:i===0?"tp":""},"<summary>Tipp "+(i+1)+"</summary><div class='tippt'>"+x+"</div>"));});w.appendChild(r);return w;}
+ if(t==="mc")return mc(b,w);
+ if(t==="assign")return assign(b,w);
+ if(t==="tarn")return tarn(b,w);
+ if(t==="lesen")return lesen(b,w);
+ if(t==="order")return order(b,w);
+ if(t==="steck")return steck(b,w);
+ if(t==="check")return checkStation(b,w);
+ if(t==="result")return result(w);
+ if(t==="erst")return erst(w);
+ if(t==="neu"){var nb=h("button",{type:"button",cls:"btn link"},"Neu an diesem iPad?");nb.addEventListener("click",function(){$("#frage").className="dlg zeigen";});w.appendChild(nb);return w;}
+ if(t==="zkopf"){w.innerHTML='<p><b>Zusatzaufgaben für Schnelle</b></p><p>Wer schon fertig ist, bearbeitet diese Zusatzaufgaben der Reihe nach in der GL-Mappe.</p><div class="sternerkl">Die Sterne zeigen, wie schwer eine Aufgabe ist: ★ machbar · ★★ schwerer · ★★★ am schwersten.</div>';return w;}
+ if(t==="zeigen2")return zeigenBox("Melde dich und zeig Aufgabe "+b.nr+" in deiner GL-Mappe. Arbeite weiter, bis deine Lehrkraft kommt.","z4","z4",w);
+ return w;}
+function zeigenBox(text,key,mappeId,w){w.appendChild(h("div",{cls:"zeigen"},'<div class="zl">'+HAND+'ZEIGEN</div><div class="zr">'+text+'</div>'));
+ var ok=key==="check"?S.check.done:!!S.mappe[mappeId];var bt=h("button",{type:"button",cls:"btn"+(S.gezeigt[key]?" sec":"")},S.gezeigt[key]?"✓ Ich habe es gezeigt":"Ich habe es gezeigt");bt.disabled=!ok&&!S.gezeigt[key];
+ bt.addEventListener("click",function(){S.gezeigt[key]=1;bt.textContent="✓ Ich habe es gezeigt";bt.className="btn sec";upd();});w.appendChild(bt);
+ if(!ok)w.appendChild(h("p",{cls:"klein"},"Der Knopf wird aktiv, wenn dein Eintrag in der GL-Mappe steht."));w.zbt=bt;return w;}
+function mappe(b,w){var done=!!S.mappe[b.id];w.className="mappe"+(done?" done":"");
+ w.innerHTML='<div class="mk">'+MAPPE+'<span>In deine GL-Mappe</span></div><div class="mq">'+b.q+'</div>'+(b.geruest?'<div class="geruest">'+b.geruest+(b.id!=="kopf"?' <span class="klein">Du kannst auch eigene Sätze schreiben.</span>':'')+'</div>':'')+(b.form?'<p class="klein">'+b.form+'</p>':'');
+ var bt=h("button",{type:"button",cls:"btn"+(done?" sec":"")},done?"✓ Steht in meiner GL-Mappe":"Steht in meiner GL-Mappe");w.appendChild(bt);
+ var ms=h("div",{cls:"muster"});if(b.a){ms.innerHTML="<b>Zum Vergleichen:</b> "+b.a;if(b.krit){var kr=h("div",{cls:"krit"},"<b>Prüf deinen Eintrag:</b>");b.krit.forEach(function(k,ki){var id="k_"+b.id+ki;var lab=h("label",null,'<input type="checkbox" id="'+id+'"'+(S.krit[id]?" checked":"")+'> '+k);lab.querySelector("input").addEventListener("change",function(ev){S.krit[id]=ev.target.checked?1:0;save();});kr.appendChild(lab);});ms.appendChild(kr);}}
+ ms.style.display=done&&b.a?"block":"none";w.appendChild(ms);
+ bt.addEventListener("click",function(){S.mappe[b.id]=1;w.className="mappe done";bt.textContent="✓ Steht in meiner GL-Mappe";bt.className="btn sec";if(b.a)ms.style.display="block";var zb=document.querySelector(".zeigen + .btn");if(zb&&b.id==="z4"){zb.disabled=false;var hint=zb.nextSibling;if(hint)hint.remove();}upd();});return w;}
+function record(id,p,m,et){if(S.first[id]==null&&et)S.first[id]={p:p,m:m,e:et};S.ans[id]={p:p,m:m};upd();}
+function fb(w,ok,txt){var f=w.querySelector(":scope > .fb");if(!f){f=h("div",{cls:"fb"});w.appendChild(f);}f.className="fb "+(ok?"ok":"no");f.innerHTML=(ok?"<b>✓ Richtig.</b> ":"<b>✗ Noch nicht.</b> ")+txt;}
+function mc(b,w){w.appendChild(h("div",{cls:"q"},b.q));var opts=shuf(b.o.map(function(o,i){return {t:o,i:i};}));var sel=null;var box=h("div",{cls:"opts"});
+ opts.forEach(function(o){var ob=h("button",{type:"button",cls:"opt"},o.t);ob.addEventListener("click",function(){sel=o.i;box.querySelectorAll(".opt").forEach(function(x){x.classList.remove("sel");x.setAttribute("aria-pressed","false");});ob.classList.add("sel");ob.setAttribute("aria-pressed","true");});box.appendChild(ob);});w.appendChild(box);
+ var pb=h("button",{type:"button",cls:"btn sec"},"Prüfen");pb.addEventListener("click",function(){if(sel==null){toast("Tippe zuerst auf eine Antwort.");return;}var good=sel===b.a;record(b.id,good?1:0,1,b.et);fb(w,good,good?b.e:(b.w&&b.w[sel]?b.w[sel]:"Lies noch einmal nach und prüfe neu."));});w.appendChild(pb);
+ if(S.ans[b.id])fb(w,S.ans[b.id].p>0,S.ans[b.id].p>0?b.e:"Tippe eine andere Antwort an und prüfe noch einmal.");return w;}
+function assign(b,w){w.appendChild(h("div",{cls:"q"},b.q));var cur={};var tb=h("table",{cls:"tafel"});
+ b.items.forEach(function(it,i){var tr=h("tr");tr.dataset.i=i;tr.appendChild(h("td",{cls:"tw"},it[0]));var td=h("td");b.cats.forEach(function(c){var cb=h("button",{type:"button",cls:"cat"},c);cb.addEventListener("click",function(){cur[i]=c;td.querySelectorAll(".cat").forEach(function(x){x.classList.remove("sel");});cb.classList.add("sel");});td.appendChild(cb);});tr.appendChild(td);tb.appendChild(tr);});
+ w.appendChild(tb);var pb=h("button",{type:"button",cls:"btn sec"},"Prüfen");pb.addEventListener("click",function(){if(Object.keys(cur).length<b.items.length){toast("Tippe zuerst in jeder Zeile auf ein Feld.");return;}var p=0;tb.querySelectorAll("tr").forEach(function(r){var i=+r.dataset.i;var ok=cur[i]===b.items[i][1];if(ok)p++;r.className=ok?"ok":"no";});
+  record(b.id,p,b.items.length,b.et);fb(w,p===b.items.length,p+" von "+b.items.length+" richtig. "+(p<b.items.length?"Lies bei den rot hinterlegten Personen noch einmal im Buch nach. ":"")+b.e);});w.appendChild(pb);
+ if(S.ans[b.id])fb(w,S.ans[b.id].p===S.ans[b.id].m,"Schon bearbeitet ("+S.ans[b.id].p+" von "+S.ans[b.id].m+"). "+b.e);return w;}
+function tarn(b,w){w.appendChild(h("div",{cls:"q"},b.q));var cur={};var tb=h("table",{cls:"tafel"});var bed=shuf(b.items.map(function(x){return x[2];}));
+ b.items.forEach(function(it,i){var tr=h("tr");tr.dataset.i=i;tr.appendChild(h("td",{cls:"tw"},it[0]+"<small>M9 b, "+it[1]+"</small>"));var td=h("td");
+  bed.forEach(function(c){var cb=h("button",{type:"button",cls:"cat"},c);cb.addEventListener("click",function(){cur[i]=c;td.querySelectorAll(".cat").forEach(function(x){x.classList.remove("sel");});cb.classList.add("sel");});td.appendChild(cb);});
+  var kl=h("div",{cls:"klar"});td.appendChild(kl);tr.appendChild(td);tb.appendChild(tr);});
+ w.appendChild(tb);var pb=h("button",{type:"button",cls:"btn sec"},"Prüfen");pb.addEventListener("click",function(){if(Object.keys(cur).length<b.items.length){toast("Tippe zuerst bei jedem Tarnwort auf eine Bedeutung.");return;}var p=0;
+  tb.querySelectorAll("tr").forEach(function(r){var i=+r.dataset.i;var ok=cur[i]===b.items[i][2];if(ok)p++;r.className=ok?"ok":"no";r.querySelector(".klar").innerHTML=ok?"<b>✓ Entschlüsselt:</b> "+b.items[i][2]:"<b>✗ Noch nicht.</b> Lies im Buch "+b.items[i][1]+" und den Satz davor und danach.";});
+  record(b.id,p,b.items.length,b.et);fb(w,p===b.items.length,p+" von "+b.items.length+" richtig. "+b.e);});w.appendChild(pb);
+ if(S.ans[b.id])fb(w,S.ans[b.id].p===S.ans[b.id].m,"Schon bearbeitet ("+S.ans[b.id].p+" von "+S.ans[b.id].m+"). "+b.e);return w;}
+function norm(t){return (t||"").toLowerCase().replace(/[„“"'.,!?()\-]/g," ").replace(/\s+/g," ").trim();}
+function lesen(b,w){w.className="lesen";w.innerHTML='<div class="lt">'+BUCH+'<span>Beim Lesen notieren</span></div>';
+ b.f.forEach(function(f,fi){var k="l_"+fi;var d=h("div",{cls:"lf"});d.appendChild(h("label",{"for":"in"+k},(fi+1)+". "+f.q));var row=h("div",{cls:"lrow"});
+  var inp=h("input",{id:"in"+k,type:"text",autocomplete:"off",autocapitalize:"off",spellcheck:"false"});inp.value=S.inp[k]||"";row.appendChild(inp);
+  var pb=h("button",{type:"button",cls:"btn sec"},"Prüfen");row.appendChild(pb);d.appendChild(row);var out=h("div");d.appendChild(out);
+  function pr(){var v=norm(inp.value);S.inp[k]=inp.value;var ok=f.ok.every(function(gr){return gr.some(function(o){return v.indexOf(o)>=0;});});record(k,ok?1:0,1,b.et);
+   out.innerHTML='<div class="fb '+(ok?"ok":"no")+'">'+(ok?"<b>✓ Richtig.</b> "+f.e:"<b>✗ Noch nicht.</b> "+f.h)+'</div>';}
+  pb.addEventListener("click",function(){if(!inp.value.trim()){toast("Trag zuerst deine Antwort ein.");return;}pr();});
+  if(S.ans[k])pr();w.appendChild(d);});
+ var kb=h("button",{type:"button",cls:"btn link"},"Ich habe kein Buch");kb.addEventListener("click",function(){toast("Frag deine Lehrkraft nach einem Buch.");});w.appendChild(kb);return w;}
+function steck(b,w){var vid=b.id;w.appendChild(h("div",{cls:"q"},b.vq));var box=h("div",{cls:"opts"});var area=h("div");
+ b.vo.forEach(function(o,i){var ob=h("button",{type:"button",cls:"opt"+(S.vorh[vid]===i?" sel":"")},o);ob.addEventListener("click",function(){if(S.vorh[vid]!=null)return;S.vorh[vid]=i;ob.classList.add("sel");upd();zeig();});box.appendChild(ob);});
+ w.appendChild(box);w.appendChild(area);
+ function zeig(){if(S.vorh[vid]==null){area.innerHTML='<div class="verdeckt">Der Steckbrief öffnet sich nach deiner Vermutung.</div>';return;}
+  area.innerHTML='<div class="fb '+(S.vorh[vid]===b.va?"ok":"no")+'">Aufgelöst: Die Besprechung dauerte <b>etwa 90 Minuten</b>.'+(S.vorh[vid]===b.va?"":" Deine Vermutung war ein Anfang; für Vermutungen gibt es keinen Abzug.")+'</div>'+
+  '<div class="steck" aria-label="Steckbrief der Besprechung"><div><div class="ex">Datum</div><div class="gross">20. Januar 1942</div><div class="ex">ein Dienstag, Beginn mittags</div></div>'+
+  '<div><div class="ex">Ort</div><div class="gross">Berlin-Wannsee</div><div class="ex">Villa Am Großen Wannsee 56–58, damals ein Gästehaus der SS</div></div>'+
+  '<div><div class="ex">Teilnehmer</div><div class="gross">15 Männer</div><div class="ex">Staatssekretäre aus Ministerien, hohe Funktionäre von NSDAP und SS; eingeladen hatte Reinhard Heydrich</div></div>'+
+  '<div><div class="ex">Dauer</div><div class="gross">ca. 90 Minuten</div><div class="ex">Die Einladung lautete: „Besprechung mit anschließendem Frühstück“.</div></div>'+
+  '<div><div class="ex">Thema</div><div class="gross">„Endlösung der Judenfrage“</div><div class="ex">Tarnwort der Täter für den Massenmord. Im Protokoll werden rund 11 Millionen Jüdinnen und Juden in ganz Europa genannt.</div></div>'+
+  '<div><div class="ex">Protokoll</div><div class="gross">30 Ausfertigungen</div><div class="ex">streng geheim, geschrieben von Adolf Eichmann (SS)</div></div></div>'+
+  '<p class="klein">Seit 1992 ist das Haus eine Gedenk- und Bildungsstätte.</p>';}
+ zeig();return w;}
+/* Reihenfolge per Tippen */
+function order(b,w){w.appendChild(h("div",{cls:"q"},b.q));var seq=[];var list=h("div",{cls:"ord"});var items=shuf(b.items.map(function(x,i){return {t:x[0],i:i};}));
+ function draw(){list.innerHTML="";items.forEach(function(it){var pos=seq.indexOf(it.i);var bt=h("button",{type:"button",cls:"opt"+(pos>=0?" sel":"")},'<span class="nr">'+(pos>=0?pos+1:"")+'</span><span>'+it.t+'</span>');
+  bt.addEventListener("click",function(){var p=seq.indexOf(it.i);if(p>=0)seq.splice(p,1);else seq.push(it.i);draw();});list.appendChild(bt);});}
+ draw();w.appendChild(list);var ctr=h("div");var pb=h("button",{type:"button",cls:"btn sec"},"Prüfen");var rb=h("button",{type:"button",cls:"btn link"},"Auswahl löschen");rb.addEventListener("click",function(){seq=[];draw();});ctr.appendChild(pb);ctr.appendChild(rb);w.appendChild(ctr);var axis=h("div",{cls:"zeitachse"});w.appendChild(axis);
+ pb.addEventListener("click",function(){if(seq.length<b.items.length){toast("Tippe alle "+b.items.length+" Ereignisse nacheinander an.");return;}var p=0;seq.forEach(function(v,k){if(v===k)p++;});
+  record(b.id,p===b.items.length?1:0,1,b.et);list.querySelectorAll(".opt").forEach(function(el,ix){var i=items[ix].i;el.classList.add(seq.indexOf(i)===i?"r":"f");});
+  fb(w,p===b.items.length,p+" von "+b.items.length+" an der richtigen Stelle. "+(p<b.items.length?"Grün umrandet = richtig, rot umrandet = falsch. Lies die Jahreszahlen im Buch noch einmal nach, tippe auf „Auswahl löschen“ und ordne neu.":b.e));if(p===b.items.length)achse();});
+ function achse(){var x0=40,x1=760,y0=1939,y1=1945;function X(y){return x0+(y-y0)/(y1-y0)*(x1-x0);}
+  var L=[[1939.7,"Überfall auf Polen",44,"middle"],[1941.75,"Babi Jar, Sept. 1941",152,"end"],[1941.95,"Vernichtungslager ab Ende 1941",178,"middle"],[1942.05,"Wannsee, 20. Januar 1942",44,"start"],[1943.3,"Warschauer Getto 1943",152,"middle"]];
+  var s='<svg viewBox="0 0 800 200" width="100%" role="img" aria-label="Zeitachse 1939 bis 1945: Morde an Juden seit 1939; die Besprechung am 20. Januar 1942 liegt nach Babi Jar und nach dem Beginn der Vernichtungslager."><line x1="'+x0+'" y1="90" x2="'+x1+'" y2="90" stroke="#12394A" stroke-width="3"/>';
+  for(var y=y0;y<=y1;y++){s+='<line x1="'+X(y)+'" y1="84" x2="'+X(y)+'" y2="96" stroke="#12394A" stroke-width="2"/><text x="'+X(y)+'" y="120" font-size="18" text-anchor="middle" fill="#1A2328">'+y+'</text>';}
+  s+='<rect x="'+X(1939.7)+'" y="72" width="'+(X(1942.05)-X(1939.7))+'" height="9" fill="#9C3F24"/><text x="'+(X(1939.7)+50)+'" y="62" font-size="16" fill="#7A2F1A">Morde an Juden seit 1939 (M9 a)</text>';
+  L.forEach(function(p,i){var hi=i===3,x=X(p[0]);s+='<circle cx="'+x+'" cy="90" r="'+(hi?9:6)+'" fill="'+(hi?"#9C3F24":"#12394A")+'"/>';
+   if(p[2]<90)s+='<line x1="'+x+'" y1="'+(i===0?72:80)+'" x2="'+x+'" y2="'+(p[2]+6)+'" stroke="#46545B" stroke-width="1.5"/>';else s+='<line x1="'+x+'" y1="98" x2="'+x+'" y2="'+(p[2]-16)+'" stroke="#46545B" stroke-width="1" stroke-dasharray="3 3"/>';
+   s+='<text x="'+(p[3]==="end"?x+2:p[3]==="start"?x+4:x)+'" y="'+p[2]+'" font-size="'+(hi?18:17)+'" font-weight="'+(hi?700:400)+'" text-anchor="'+p[3]+'" fill="#1A2328">'+p[1]+'</text>';});
+  s+='<text x="'+x0+'" y="196" font-size="14" fill="#46545B">Vereinfachte Zeitachse, Abstände nach Jahren</text></svg>';axis.innerHTML=s;}
+ if(S.ans[b.id]){fb(w,S.ans[b.id].p===S.ans[b.id].m,S.ans[b.id].p===S.ans[b.id].m?"Schon bearbeitet. "+b.e:"Ordne neu und prüfe noch einmal.");if(S.ans[b.id].p===S.ans[b.id].m)achse();}
+ return w;}
+/* Erst fertig machen */
+function erst(w){w.innerHTML='<div class="auftrag">Wer die Lernseite zur Entrechtung vom Dienstag noch nicht bis zum CHECK geschafft hat: Öffne sie mit dem Knopf unten. Tippe dort oben auf „Übersicht“ und dann auf die Station, bei der du aufgehört hast. Deine Einträge stehen in deiner GL-Mappe. Arbeite bis einschließlich CHECK. Dann komm hierher zurück und mach weiter.</div>'+
+ '<p><a class="erstlink" href="'+C.erstUrl+'" target="_blank" rel="noopener">'+BUCH.replace('#12394A','#fff')+'Lernseite Entrechtung öffnen</a></p><p class="klein">Die Seite öffnet sich in einem neuen Tab. Diese Seite bleibt offen. Wer am Dienstag schon bis zum CHECK fertig war, tippt sofort unten auf „Fertig oder schon erledigt“.</p>';
+ var bt=h("button",{type:"button",cls:"btn"+(S.done.erst?" sec":"")},S.done.erst?"✓ Fertig oder schon erledigt":"Fertig oder schon erledigt");bt.addEventListener("click",function(){S.done.erst=1;bt.textContent="✓ Fertig oder schon erledigt";bt.className="btn sec";upd();});w.appendChild(bt);return w;}
+/* ---------- Check-Station ---------- */
+function checkStation(b,w){var ck=S.check;var wrap=h("div",{cls:"checkst"});w.appendChild(wrap);
+ wrap.innerHTML='<div class="cklabel">'+HAKEN+'CHECK</div><ol class="drei"><li>'+b.form+'</li><li>Prüf deinen Satz mit den 3 Fragen.</li><li>Das Ergebnis zeigt die Ampel: Grün: Arbeite weiter. Rot: Arbeite auch weiter. Deine Lehrkraft sieht den roten Rahmen und kommt zu dir.</li></ol><div class="geruest">'+b.geruest+' <span class="klein">Du kannst auch eigene Sätze schreiben.</span></div>';
+ var go1=h("button",{type:"button",cls:"btn"},"Steht in meiner GL-Mappe");wrap.appendChild(go1);var area=h("div");wrap.appendChild(area);
+ go1.addEventListener("click",function(){ck.satz=1;save();ask();});
+ function ask(){go1.style.display="none";area.innerHTML="";var qs=shuf(b.diag.map(function(v){return v[Math.floor(Math.random()*v.length)];}));var sel={};
+  qs.forEach(function(q,qi){var d=h("div");d.appendChild(h("div",{cls:"q"},(qi+1)+". "+q.q));var ob=h("div",{cls:"opts"});shuf(q.o.map(function(t,i){return {t:t,i:i};})).forEach(function(o){var bt=h("button",{type:"button",cls:"opt"},o.t);bt.addEventListener("click",function(){sel[qi]=o.i;ob.querySelectorAll(".opt").forEach(function(x){x.classList.remove("sel");});bt.classList.add("sel");});ob.appendChild(bt);});d.appendChild(ob);area.appendChild(d);});
+  var pr=h("button",{type:"button",cls:"btn"},"Prüfen");area.appendChild(pr);
+  pr.addEventListener("click",function(){if(Object.keys(sel).length<3){toast("Beantworte alle 3 Fragen.");return;}var wrong=[];qs.forEach(function(q,qi){if(sel[qi]!==0)wrong.push(q);});
+   if(!wrong.length){ck.state="gruen";ck.done=true;S.help=false;upd();area.innerHTML='<div class="fb ok"><b>✓ Check geschafft.</b> Dein Rahmen ist grün. Mach jetzt den ZEIGEN-Kasten unten.</div>';zb();vollbild("gruen");return;}
+   ck.tries++;save();
+   if(ck.tries>=2&&ck.state!=="gruen"){ck.state="rot";ck.done=true;upd();area.innerHTML='<div class="fb no"><b>?</b> '+wrong.map(function(q){return q.h;}).join(" ")+' Arbeite weiter. Deine Lehrkraft sieht den roten Rahmen und kommt zu dir. Danach beantwortest du hier neue Fragen.</div>';var nb=h("button",{type:"button",cls:"btn sec"},"Neue Fragen (nach der Hilfe)");nb.addEventListener("click",ask);area.appendChild(nb);zb();vollbild("rot");return;}
+   area.innerHTML='<div class="fb no"><b>Noch nicht ganz.</b> '+wrong.map(function(q){return q.h;}).join(" ")+' In 20 Sekunden bekommst du neue Fragen.</div>';var n=20;var cd=h("div",{cls:"klein"},"Noch "+n+" Sekunden");area.appendChild(cd);var tm=setInterval(function(){n--;cd.textContent="Noch "+n+" Sekunden";if(n<=0){clearInterval(tm);ask();}},1000);});}
+ var zw=h("div");w.appendChild(zw);zeigenBox("Leg deine GL-Mappe aufgeschlagen an den Tischrand. Melde dich kurz, dann arbeite weiter. Deine Lehrkraft kommt zu dir.","check",null,zw);
+ function zb(){if(zw.zbt){zw.zbt.disabled=false;var hn=zw.querySelector("p.klein");if(hn)hn.remove();}}
+ if(ck.state==="gruen"){go1.style.display="none";area.innerHTML='<div class="fb ok"><b>✓ Check geschafft.</b> Die Zusatzaufgaben sind offen.</div>';}
+ else if(ck.state==="rot"){go1.style.display="none";area.innerHTML='<div class="fb no"><b>?</b> Arbeite weiter. Deine Lehrkraft kommt zu dir.</div>';var nb=h("button",{type:"button",cls:"btn sec"},"Neue Fragen (nach der Hilfe)");nb.addEventListener("click",ask);area.appendChild(nb);}
+ else if(ck.satz)ask();
+ if(S.check.done){var hw=h("p",{cls:"klein"},"Danach geht es mit „Weiter“ zu den Zusatzaufgaben für Schnelle. Das Abschlussquiz erreichst du von dort jederzeit mit dem Knopf „Weiter zum Abschlussquiz“.");w.appendChild(hw);}
+ return w;}
+/* ---------- Ergebnis ---------- */
+function stufe(p){return p>=85?["A","Sicher"]:p>=65?["B","Gut, kleine Lücken"]:p>=40?["C","Teilweise – wiederholen"]:["D","Noch unsicher – noch einmal üben"];}
+function quizVoll(){var ids=["q1","q2","q3","q4","q5","q6"];return ids.every(function(i){return S.ans[i];});}
+function result(w){var box=h("div");w.appendChild(box);
+ function zeichne(){if(!quizVoll()){box.innerHTML='<p class="klein">Beantworte alle 6 Fragen. Dann erscheint hier dein Ergebnis.</p>';return;}
+  var P=0,M=0,P2=0;Object.keys(S.first).forEach(function(k){var f=S.first[k];if(f.e!=="quiz")return;P+=f.p;M+=f.m;P2+=(S.ans[k]||f).p;});
+  var tot=etMax("quiz");var pc=Math.round(P/tot*100);var s=stufe(pc);
+  var html='<div class="erg"><h2 style="margin-top:0">Dein Ergebnis</h2><div class="stz s'+s[0]+'"><span class="stempel">'+s[0]+'</span><div><div style="font-size:22px;font-weight:700">Stufe '+s[0]+': '+s[1]+'</div><div>1. Versuch: '+P+' von '+tot+' Punkten ('+pc+' %)</div>'+(P2>P?'<div>Nach Verbesserung: '+P2+' von '+tot+' Punkten. Du hast dich um '+(P2-P)+(P2-P===1?' Punkt':' Punkte')+' verbessert.</div>':'')+'</div></div>';
+  
+  html+='<p class="klein">Stufe und Punkte gelten für die 6 Quizfragen im ersten Versuch. Die Häkchen zeigen, wie sicher du in den einzelnen Aufgaben warst.</p><ul class="per">';C.etappen.forEach(function(e){var n=haken(e.k);var v=etW(e.k);html+='<li><b>'+e.n+'</b> · '+(n==null?"noch offen":kreis(n>0)+kreis(n>1)+kreis(n>2))+' · '+v[0]+' von '+etMax(e.k)+(n!=null&&n<3?' – sieh dir noch einmal '+e.wo+' an':'')+'</li>';});html+='</ul>';
+  html+='<h3 class="serif" style="font-size:22px;color:#12394A;margin:16px 0 4px">Dein Arbeitsstand</h3>'+torte();
+  if(s[0]==="A")html+='<p>Das sitzt. Bei den Zusatzaufgaben für Schnelle kannst du weiterarbeiten.</p>';
+  html+='<div class="mappe done"><div class="mk">'+MAPPE+'<span>In deine GL-Mappe</span></div><div class="mq">Schreib in deine GL-Mappe unter deinen Check: Quiz: '+P+' von '+tot+' Punkten, Stufe '+s[0]+'.</div></div><p class="klein">Fertig? Schließe zum Schluss diesen Tab.</p></div>';
+  box.innerHTML=html;var fx=h("button",{type:"button",cls:"btn sec",style:"margin-top:12px"},"Fehler verbessern");fx.addEventListener("click",fehler);box.querySelector(".erg").appendChild(fx);}
+ zeichne();result.re=zeichne;return w;}
+function torte(){var first=0,verb=0,beitr=0,offen=0;UNITS.forEach(function(u){if(u.kind!=="auf"){if(unitDone(u))beitr++;else offen++;return;}if(u.id==="chk"||u.id.slice(0,2)==="v_"){if(unitDone(u))beitr++;else offen++;return;}var f=S.first[u.id],a=S.ans[u.id];if(!a){offen++;return;}if(!f){beitr++;return;}if(f.p===f.m)first++;else if(a.p===a.m)verb++;else offen++;});
+ var parts=[["Im ersten Versuch richtig",first,"#12394A","none"],["Nach „Fehler verbessern“ richtig",verb,"#5E8FA3","url(#str)"],["Erledigte Buch- und Mappenbeiträge",beitr,"#C9A98F","url(#pkt)"],["Noch offen oder noch falsch",offen,"#FFFFFF","none"]];var tot=first+verb+beitr+offen;var a0=-Math.PI/2;
+ var svg='<svg width="180" height="180" viewBox="-1 -1 2 2" role="img" aria-label="Arbeitsstand: '+parts.map(function(p){return p[0]+" "+p[1];}).join(", ")+'"><defs><pattern id="str" width=".12" height=".12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width=".12" height=".12" fill="#5E8FA3"/><rect width=".05" height=".12" fill="#2C5E72"/></pattern><pattern id="pkt" width=".14" height=".14" patternUnits="userSpaceOnUse"><rect width=".14" height=".14" fill="#C9A98F"/><circle cx=".07" cy=".07" r=".03" fill="#6E4A2E"/></pattern></defs>';
+ parts.forEach(function(p){if(!p[1])return;var a1=a0+p[1]/tot*2*Math.PI;var big=a1-a0>Math.PI?1:0;var d=p[1]===tot?'M0 -0.98 A0.98 0.98 0 1 1 -0.001 -0.98Z':'M0 0 L'+Math.cos(a0)*.98+' '+Math.sin(a0)*.98+' A.98 .98 0 '+big+' 1 '+Math.cos(a1)*.98+' '+Math.sin(a1)*.98+'Z';svg+='<path d="'+d+'" fill="'+(p[3]!=="none"?p[3]:p[2])+'" stroke="#1A2328" stroke-width=".015"/>';a0=a1;});
+ svg+='</svg>';var leg='<ul class="leg">';parts.forEach(function(p){leg+='<li><span class="sw" style="background:'+p[2]+(p[3]==="url(#str)"?";background-image:repeating-linear-gradient(45deg,#2C5E72 0 4px,#5E8FA3 4px 9px)":p[3]==="url(#pkt)"?";background-image:radial-gradient(#6E4A2E 2px,transparent 2.5px);background-size:8px 8px":"")+'"></span>'+p[0]+': '+p[1]+(p[1]===1?' Aufgabe':' Aufgaben')+'</li>';});leg+='</ul>';
+ return '<div class="torte">'+svg+leg+'</div>';}
+function fehler(){for(var i=0;i<ST.length;i++){var bad=false;UNITS.forEach(function(u){if(u.s===i&&u.kind!=="mappe"&&S.ans[u.id]&&S.ans[u.id].p<S.ans[u.id].m)bad=true;});if(bad){go(i);toast("Bearbeite die markierten Aufgaben noch einmal. Danach zurück zum Abschlussquiz.");return;}}toast("Alles richtig. Es gibt nichts zu verbessern.");}
+var _upd=upd;upd=function(){_upd();if(result.re&&S.st===QZ)result.re();};
+/* Start */
+$("#nein").addEventListener("click",function(){$("#frage").className="dlg";});
+$("#ja").addEventListener("click",function(){S=fresh();save();$("#frage").className="dlg";render();window.scrollTo(0,0);});
+if(!store){var sw=$("#speicher");if(sw)sw.style.display="block";}
+if(location.hash==="#start"){S.st=2;}
+render();
+})();
+</script>
+</body></html>
