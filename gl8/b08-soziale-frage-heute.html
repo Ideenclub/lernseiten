@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ist die soziale Frage heute gelöst?</title>
+<style>
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;overflow-x:clip}img,svg{max-width:100%;height:auto}button,.opt,.cat,.btn,.nb,.bk,summary,label{touch-action:manipulation}input{font-size:17px}
+:root{--nacht:#27345C;--nacht2:#34447A;--taube:#4A5A8C;--th:#DDE2EF;--th2:#EEF0F6;--oliv:#8A4F00;--ol:#F6EBD6;--grund:#ECEEF4;--ink:#161B2C;--mut:#454C61;--li:#C6CBDA;--sans:"Avenir Next","Segoe UI",system-ui,-apple-system,sans-serif;--head:"Gill Sans","Gill Sans MT",Seravek,"Avenir Next",sans-serif;--rahmen:max(8vmin,44px);--barh:calc(var(--rahmen) + 60px)}
+body{margin:0;background:var(--grund);color:var(--ink);font:18px/1.55 var(--sans);hyphens:auto;overflow-wrap:break-word;padding:calc(var(--barh) + 16px) max(var(--rahmen),env(safe-area-inset-right)) calc(var(--rahmen) + 90px + env(safe-area-inset-bottom)) max(var(--rahmen),env(safe-area-inset-left))}
+h1,h2,h3,.ser{font-family:var(--head)}
+body.innen header.kopf{display:none}
+header.kopf{max-width:940px;margin:0 auto 4px;padding:6px 2px 10px;border-bottom:1px solid var(--li)}
+.kw{font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--oliv);font-weight:700}
+h1{font-size:32px;line-height:1.15;margin:6px 0 6px;font-weight:700;color:var(--nacht)}
+.kz{font-size:16px;color:var(--mut)}
+main{max-width:940px;margin:0 auto}
+/* Lagebericht-Blatt */
+.bericht{background:#fff;margin-top:22px;border-top:6px solid var(--nacht);padding:0 0 20px}
+.bkopf{display:flex;align-items:stretch;border-bottom:1px solid var(--li)}
+.bnr{flex:0 0 auto;min-width:64px;padding:0 14px;display:flex;align-items:center;justify-content:center;background:var(--th);color:var(--nacht);font:700 22px/1 "Avenir Next",system-ui,sans-serif;letter-spacing:.02em}
+.bnr.z{background:var(--ol);color:var(--oliv)}
+.bteil{padding:10px 16px;font-size:14px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--taube);display:flex;align-items:center}
+.binh{padding:6px 26px 0}
+h2{font-size:28px;line-height:1.2;margin:14px 0 12px;color:var(--nacht);font-weight:700}
+p{margin:0 0 10px}.klein{font-size:16px;color:var(--mut)}
+.auftrag{font-size:19px;margin:8px 0 14px}
+.auftrag b{color:var(--nacht)}
+.q{font-weight:600;font-size:18px;margin:18px 0 8px}
+.opts{display:flex;flex-direction:column;gap:10px;margin-bottom:12px}
+button{font-family:inherit}
+.opt,.cat,.tg{min-height:48px;padding:10px 16px;text-align:left;border:2px solid #6A7684;border-bottom-width:4px;background:#fff;color:var(--ink);font-size:17px;line-height:1.35;cursor:pointer;border-radius:7px}
+.opt:hover,.cat:hover,.tg:hover{background:var(--th2)}
+.opt:focus-visible,.cat:focus-visible,.tg:focus-visible,.btn:focus-visible,.nb:focus-visible,.bk:focus-visible,.pk:focus-visible{outline:3px solid var(--oliv);outline-offset:2px}
+.opt:active,.cat:active,.tg:active{background:var(--th)}
+.opt.sel,.cat.sel,.tg.sel{background:var(--nacht);color:#fff;border-color:var(--nacht)}
+.opt.sel::before,.cat.sel::before{content:"gewählt: ";font-size:14px;font-weight:600}
+.btn{min-height:48px;padding:10px 20px;border:2px solid var(--nacht);border-bottom-width:4px;background:var(--nacht);color:#fff;font-size:17px;font-weight:600;cursor:pointer;border-radius:7px;margin:6px 10px 6px 0}
+.btn:hover{background:var(--nacht2)}.btn:active{transform:translateY(2px);border-bottom-width:2px}
+.btn.sec{background:#fff;color:var(--nacht)}.btn.sec:hover{background:var(--th2)}
+.btn.ol{background:var(--oliv);border-color:var(--oliv)}.btn.ol:hover{background:#3B4618}
+.btn.link{background:transparent;border-color:transparent;color:var(--nacht);text-decoration:underline;text-underline-offset:3px}
+.btn:disabled{background:#fff;color:#56616D;border-color:#A7B1BC;cursor:default;transform:none}
+.fb{margin:12px 0;padding:12px 16px;font-size:17px;line-height:1.45;background:#F4F6F8;border-left:6px solid}
+.fb.ok{border-color:#0B6B33}.fb.no{border-color:#B3261E}.fb.neu{border-color:var(--taube)}
+/* Fundstelle (fest) */
+.fund{display:flex;gap:10px;align-items:flex-start;padding:8px 12px;margin:12px 0;font-size:17px;background:var(--ol);border-left:5px solid var(--oliv)}
+.fund svg{flex:0 0 auto;margin-top:2px}
+/* Mappe (fest) */
+.mappe{border:2px dashed var(--oliv);border-radius:4px;padding:14px 16px;margin:18px 0;background:#fff}
+.mk{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--oliv)}
+.mappe .mq{font-size:18px;margin:8px 0 8px}.mappe.done{border-style:solid;border-color:#0B6B33}
+.mappe .frei{font-size:14px;font-weight:700;color:var(--taube);letter-spacing:.06em;text-transform:uppercase;margin-left:6px}
+.geruest{background:var(--th2);padding:10px 14px;margin:8px 0;font-size:17px;border-left:4px solid var(--taube)}
+.muster{background:var(--th2);padding:12px 14px;margin-top:10px;font-size:17px}
+.krit{margin-top:8px;font-size:16px}.krit label{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}.krit input{width:26px;height:26px}
+/* Lesenachweis (fest) */
+.lesen{border:3px solid var(--nacht);padding:14px 16px;margin:14px 0;background:#fff}
+.lesen .lt{display:flex;gap:10px;align-items:center;font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;color:var(--nacht)}
+.lf{margin:12px 0}.lf label{display:block;font-size:17px;font-weight:600;margin-bottom:6px}
+.lrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.lrow input{flex:1;min-width:200px;min-height:48px;font-size:18px;padding:8px 12px;border:2px solid #6A7684;border-radius:7px;font-family:inherit;color:var(--ink);background:#fff}
+/* Bild A */
+figure.bild{margin:12px 0 14px}figure.bild img{display:block;width:100%;height:auto;max-height:46vh;object-fit:cover}
+figure.bild figcaption{font-size:15px;color:var(--mut);padding:6px 0 0;border-bottom:1px solid var(--li)}
+.aussage{font:700 26px/1.25 var(--head);color:var(--nacht);padding:14px 18px;border-left:6px solid var(--oliv);background:var(--ol);margin:10px 0 14px}
+.wahl{display:flex;gap:10px;flex-wrap:wrap}.wahl .opt{flex:1 1 200px;text-align:center}
+/* Pruefprotokoll (Aufgabe 3) */
+.fall{border:1px solid var(--li);border-left:6px solid var(--taube);margin:14px 0;padding:12px 14px;background:#fff}
+.fall.bsp{background:var(--th2)}
+.fall .fn{font-weight:700;color:var(--nacht);font-size:17px;letter-spacing:.04em}
+.fall .ft{margin:4px 0 8px;font-size:18px}
+.prow{display:grid;grid-template-columns:1fr auto;gap:8px 12px;align-items:center;padding:6px 0;border-top:1px dotted var(--li)}
+.prow .pl{font-size:16px}
+.prow .pz{display:flex;gap:8px}
+.tg{min-width:76px;text-align:center;padding:8px 12px}
+.tg:disabled{cursor:default}
+.tg.sel:disabled{background:var(--taube);border-color:var(--taube);color:#fff}
+.fall.ok{border-left-color:#0B6B33}.fall.no{border-left-color:#B3261E}
+.klar{font-size:16px;margin-top:6px}
+@media (max-width:620px){.prow{grid-template-columns:1fr}}
+/* Friedenstreppe */
+.treppe{margin:10px 0 6px;background:#fff}
+.feld{display:grid;grid-template-columns:minmax(170px,1fr) auto;gap:8px 12px;align-items:center;padding:8px 0;border-top:1px dotted var(--li)}
+.feld .fw{font-weight:600;font-size:18px}
+.feld .fz{display:flex;gap:8px;flex-wrap:wrap}
+.feld .cat{min-width:96px;text-align:center;font-size:16px}
+.feld.ok .fw::after{content:"  ✓";color:#0B6B33}.feld.no .fw::after{content:"  ✗";color:#B3261E}
+.feld .klar{grid-column:1/-1}
+@media (max-width:700px){.feld{grid-template-columns:1fr}}
+/* Positionslinie */
+.linie{border:1px solid var(--li);padding:12px 14px 14px;margin:14px 0;background:var(--th2)}
+.linie .lq{font-weight:700;font-size:17px;color:var(--nacht)}
+.spur{position:relative;display:flex;justify-content:space-between;margin:14px 6px 4px}
+.spur::before{content:"";position:absolute;left:30px;right:30px;top:50%;height:3px;background:var(--taube)}
+.pk{position:relative;min-width:110px;min-height:48px;border:2px solid var(--nacht);border-bottom-width:4px;border-radius:7px;background:#fff;color:var(--nacht);font-size:17px;font-weight:700;cursor:pointer}
+.pk.sel{background:var(--nacht);color:#fff}
+/* Fakten */
+.fakt{border:1px solid var(--li);margin:12px 0;background:#fff}
+.fakt .fk{background:var(--th);color:var(--nacht);font-weight:700;font-size:15px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px}
+.fakt .fx{padding:10px 14px;font-size:18px}
+.fakt .fq{font-size:15px;color:var(--mut);padding:0 14px 10px}
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:760px){.zwei{grid-template-columns:1fr}}
+/* Tafel fuer Zuordnungen */
+.tafel{border-collapse:collapse;width:100%;margin:10px 0}
+.tafel td{border-top:1px solid var(--li);padding:10px 8px;vertical-align:top}
+.tafel .tw{font-size:18px;width:40%}
+.tafel .cat{display:block;width:100%;margin:0 0 8px;font-size:16px;min-height:48px}
+.tafel tr.ok td{background:#EDF5EF}.tafel tr.no td{background:#FBEEEC}
+@media (max-width:760px){.tafel td{display:block}.tafel .tw{width:auto;border-top:2px solid var(--nacht)}}
+details{margin:6px 0}summary{cursor:pointer;min-height:48px;line-height:48px;font-weight:700;font-size:17px;color:var(--nacht)}
+.tippt{padding:4px 0 10px 14px;border-left:4px solid var(--li);font-size:17px}
+.tipprow{display:flex;flex-wrap:wrap;gap:4px 22px;border-top:1px solid var(--li);margin-top:14px}
+/* Haekchen */
+.hk{display:flex;align-items:center;gap:8px;margin:18px 0 4px;padding:12px 14px;background:var(--th2);border-top:1px solid var(--li)}
+.hk .sat{font-size:17px;margin-left:8px}
+/* Check und ZEIGEN (fest) */
+.checkst{border:3px solid var(--nacht);padding:18px;background:#fff}
+.cklabel{display:inline-flex;align-items:center;gap:8px;background:var(--nacht);color:#fff;font-weight:800;font-size:19px;letter-spacing:.08em;padding:5px 14px}
+.drei{padding-left:26px;font-size:18px}.drei li{margin:6px 0}
+.zeigen{display:grid;grid-template-columns:136px 1fr;border:3px solid var(--nacht);margin:18px 0 8px;background:#fff}
+.zeigen .zl{background:var(--nacht);color:#fff;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:800;font-size:19px;letter-spacing:.06em;padding:8px}
+.zeigen .zr{padding:12px 16px;font-weight:700;font-size:18px}
+@media (max-width:600px){.zeigen{grid-template-columns:1fr}}
+.fluester{display:flex;gap:12px;align-items:flex-start;border:2px solid var(--taube);padding:12px 14px;margin:18px 0 6px;background:var(--th2)}
+.fluester svg{flex:0 0 auto}
+.teilwechsel{border:2px solid var(--taube);background:var(--th2);padding:10px 14px;margin:12px 0;font-size:17px}
+.sternerkl{background:var(--ol);padding:8px 12px;font-size:16px;display:inline-block;margin:6px 0}
+.st{color:var(--oliv);letter-spacing:2px;margin-left:6px;font-size:19px}
+.zkopf{border-bottom:1px solid var(--li);padding-bottom:8px;margin-bottom:6px}
+/* Pruefraster (Zusatzaufgabe 13) */
+.raster{border:2px solid var(--taube);padding:12px 14px;margin:14px 0;background:#fff}
+/* Ergebnis */
+.erg{border-top:6px solid var(--oliv);padding:6px 0 0;background:#fff}
+.stempel{display:inline-flex;align-items:center;justify-content:center;width:86px;height:86px;border:4px solid var(--nacht);color:var(--nacht);font:800 46px var(--head)}
+.sA .stempel{border-radius:50%}.sB .stempel{border-radius:14px}.sC .stempel{border-style:dashed}.sD .stempel{border-style:dotted}
+.stz{display:flex;align-items:center;gap:18px;margin:12px 0;flex-wrap:wrap}
+.torte{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin:14px 0}
+.leg{list-style:none;padding:0;margin:0;font-size:16px}.leg li{display:flex;gap:10px;align-items:center;margin:6px 0}
+.sw{width:22px;height:22px;border:1px solid #333;flex:0 0 22px}
+.per{padding-left:0;list-style:none}.per li{padding:6px 0;border-bottom:1px solid var(--li);font-size:17px}
+/* Bedienrahmen (fest) */
+#ampel{position:fixed;inset:0;border:var(--rahmen) solid #B0B5BA;pointer-events:none;z-index:9990}
+#ampel.rot{border-color:#E53935}#ampel.gruen{border-color:#0B6B33}
+#ampelbar{position:fixed;top:0;left:0;right:0;height:var(--barh);z-index:9995;display:flex;flex-direction:column;background:#B0B5BA;color:#111}
+#ampelbar.rot{background:#E53935;color:#fff}#ampelbar.gruen{background:#0B6B33;color:#fff}
+.zeile1{height:var(--rahmen);display:flex;align-items:center;gap:14px;padding:0 12px;font-weight:700}
+#kurz{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:19px}
+#zst{font-size:20px;letter-spacing:.06em;white-space:nowrap}#zst b{margin-right:.3em}
+.zeile2{height:60px;margin:0 var(--rahmen);background:#fff;color:var(--ink);display:flex;align-items:center;gap:12px;padding:0 10px;border-bottom:3px solid var(--nacht)}
+.bk{min-height:46px;padding:4px 12px;display:inline-flex;align-items:center;gap:8px;border:2px solid var(--nacht);border-bottom-width:4px;background:#fff;color:var(--nacht);font-weight:700;font-size:16px;cursor:pointer;border-radius:7px}
+.bk:hover{background:var(--th2)}.bk.voll{background:var(--nacht);color:#fff}.bk.voll:hover{background:var(--nacht2)}
+#schritt{display:flex;flex-direction:column;gap:3px;min-width:120px;flex:1;font-size:15px;font-weight:700;color:var(--ink)}
+.balken{position:relative;height:10px;background:var(--th);border-radius:5px}.balken i{position:absolute;left:0;top:0;bottom:0;background:var(--nacht);border-radius:5px}
+.balken b{position:absolute;top:-4px;width:4px;height:18px;background:var(--oliv)}
+#erledigt{font-size:15px;font-weight:700;white-space:nowrap;color:var(--ink)}
+#hilfek{margin-left:auto}
+@media (max-width:700px){#erledigt{display:none}#schritt{min-width:80px}.bk{padding:4px 8px;font-size:15px}}
+#unten{position:fixed;left:var(--rahmen);right:var(--rahmen);bottom:var(--rahmen);z-index:9980;background:#fff;border-top:3px solid var(--nacht);display:flex;align-items:center;justify-content:space-between;padding:10px 8px}
+.nb{min-height:52px;min-width:130px;padding:8px 16px;border:2px solid var(--nacht);border-bottom-width:4px;background:var(--nacht);color:#fff;font-size:17px;font-weight:700;border-radius:7px;cursor:pointer}.nb:hover{background:var(--nacht2)}.nb:disabled{background:#fff;color:#56616D;border-color:#A7B1BC;cursor:default}
+#vollbild{display:none}#vollbild.zeigen{display:flex;position:fixed;inset:0;z-index:9998;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:5vmin}
+#vollbild.rot{background:#E53935;color:#fff}#vollbild.gruen{background:#0B6B33;color:#fff}
+.vsym{font:800 min(40vmin,8cm)/1 system-ui,sans-serif}.vwort{font:800 min(14vmin,3.5cm)/1.1 system-ui,sans-serif;letter-spacing:.06em}.vtxt{font-size:max(24px,min(4.6vmin,28px));font-weight:700;max-width:30em;margin:10px 0}.vinfo{font-size:24px;font-weight:700;max-width:34em}
+.vbtn{min-height:52px;padding:10px 26px;border:3px solid #fff;background:#fff;color:#111;font:800 18px system-ui;border-radius:7px;margin-top:12px;cursor:pointer}
+.dlg{display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:9997;align-items:center;justify-content:center}.dlg.zeigen{display:flex}
+.box{background:#fff;padding:22px;max-width:580px;width:92%;max-height:80vh;overflow:auto;border-top:6px solid var(--nacht)}
+.box h3{color:var(--nacht);font-size:24px;margin:0 0 10px}
+.ul{list-style:none;padding:0;margin:0 0 12px}.ul li{border-bottom:1px solid var(--li)}
+.ul li.th{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--taube);padding:12px 4px 4px;border-bottom:0}
+.ueb{width:100%;min-height:48px;border:0;background:none;font-size:17px;text-align:left;color:var(--ink);cursor:pointer;padding:6px 4px;display:flex;gap:10px;align-items:center}
+.ueb:disabled{color:#56616D;cursor:default}.ueb .ha{width:26px;flex:0 0 26px;color:#0B6B33;font-weight:800}
+.hier{background:var(--nacht);color:#fff;font-size:13px;font-weight:700;padding:2px 8px;margin-left:auto;white-space:nowrap}
+#toast{position:fixed;left:50%;bottom:calc(var(--rahmen) + 92px);transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 18px;opacity:0;pointer-events:none;z-index:9996;max-width:80vw;font-size:16px}#toast.show{opacity:1}
+.fuss{max-width:940px;margin:18px auto 0;color:var(--mut);font-size:14px}
+.hakani path{stroke-dasharray:30;stroke-dashoffset:30;animation:hz .5s ease-out forwards}@keyframes hz{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.hakani path{stroke-dashoffset:0}}
+
+.bericht{border-top:0;border-left:8px solid var(--nacht);border-radius:0 10px 10px 0}
+.bnr{border-radius:0 0 10px 0}
+h2{letter-spacing:.01em}
+.fakt{border-left:4px solid var(--oliv)}.fakt .fk{background:var(--ol);color:#5C3500}
+
+.opts.wahl{flex-direction:row}.lrow{gap:12px!important}p.klein,.klein{font-size:17px}.tafel .cat{margin-bottom:12px!important}.grafik{margin:10px 0}.vorher{border-left:5px solid var(--oliv);padding:4px 0 4px 14px;margin:14px 0}
+.regler{background:var(--th2);padding:14px 16px;margin:14px 0}.regler input[type=range]{color:var(--ink);width:100%;min-height:44px;accent-color:var(--nacht)}
+.rgwert{font:700 28px/1.2 var(--head);color:var(--nacht)}.rgskala{display:flex;justify-content:space-between;font-size:15px;color:var(--mut)}
+.rgaus{background:#fff;border-left:6px solid var(--nacht);padding:12px 14px;margin-top:8px;min-height:84px}
+.weiterlink{display:inline-flex;align-items:center;text-decoration:none;font-size:19px;padding:12px 24px;margin-top:10px}
+.ast{font-size:22px;color:var(--nacht);margin:16px 0 4px}
+.binh p,.binh .auftrag,.binh .q,.binh .mq{max-width:68ch}
+.btn:active,.opt:active,.cat:active,.nb:active,.bk:active{transform:scale(.98);filter:brightness(.94)}
+@media (prefers-reduced-motion:reduce){.btn:active,.opt:active,.cat:active,.nb:active,.bk:active{transform:none}}
+</style></head><body>
+<header class="kopf"><div class="kw">Gesellschaftslehre · Klasse 8 · Kap. 9 Industrialisierung</div>
+<h1>Ist die soziale Frage heute gelöst?</h1>
+<div class="kz">Du brauchst: GL-Mappe, Buch, Stift</div></header>
+<main id="main"></main>
+<div id="speicher" class="fuss" style="display:none">Dieser Browser speichert keinen Zwischenstand. Wenn du die Seite neu lädst, beginnst du von vorn. Was in deiner GL-Mappe steht, bleibt.</div>
+<div id="unten"></div>
+<div id="ueber" class="dlg" role="dialog" aria-label="Übersicht"><div class="box" id="ueberbox"></div></div>
+<div id="frage" class="dlg"><div class="box"><p><b>Neu an diesem iPad?</b> Dann beginnst du ganz von vorn. Alle Antworten auf dieser Seite werden gelöscht. Was in deiner GL-Mappe steht, bleibt.</p><button type="button" class="btn" id="ja">Ja, von vorn beginnen</button><button type="button" class="btn sec" id="nein">Abbrechen</button></div></div>
+<div id="huerde" class="dlg"><div class="box"><p><b>Hast du Tipp 1 schon gelesen?</b></p><button type="button" class="btn sec" id="tipp1j">Erst Tipp 1 ansehen</button><button type="button" class="btn" id="hilfej">Ja, trotzdem HILFE rufen</button></div></div>
+<div id="toast" role="status"></div>
+
+<script>
+window.LS={id:"gl8b08sozialefrageheute",
+kurz:"GL 8 · Ist die soziale Frage heute gelöst?",
+teilname:"Soziale Frage heute",
+teile:{},
+punkte:false,
+tf:["#27345C","#8E9CC4","#E3C27A","#1A2440"],
+img:{},
+next:{url:"b09-industrielle-revolutionen.html",txt:"Weiter zu Teil 2 →",hinweis:"<b>In der Doppelstunde geht es jetzt mit Teil 2 weiter.</b> Vorher zwei Minuten Flüster-Abgleich: Lest euch eure Check-Sätze leise vor und ergänzt in der GL-Mappe, was beim anderen fehlt. Allein: Vergleiche deinen Satz mit dem Mustersatz oben."},
+checkFrage:{check1:"Warum ist die soziale Frage heute noch nicht gelöst?"},
+stations:[
+{k:"kopf",tab:"Mappen-Kopf",t:"Deine GL-Mappe vorbereiten",blocks:[
+ {type:"html",html:"<p>Zur Zeit der Industrialisierung arbeiteten in Deutschland auch Kinder in Fabriken (Buch S. 257, M7). Mit Bismarcks Sozialversicherung begann der Sozialstaat. Heute prüfst du, ob die soziale Frage damit gelöst ist.</p><p class='klein'>Weg durch die Seite: Aufgabe 1 → 2 → 3 → 4 → CHECK + ZEIGEN → Zusatzaufgaben 5–9 (bei 5: ZEIGEN) → Abschlussquiz.</p>"},
+ {type:"mappe",id:"kopf",q:"Schreib oben links das Thema: <b>Ist die soziale Frage heute gelöst?</b> Schreib oben rechts daneben das Datum. Trag das Thema auch in dein Inhaltsverzeichnis ein.",form:"Darunter kommt deine Antwort zu Aufgabe 1."},
+ {type:"neu"}]},
+{k:"a1",tab:"Aufgabe 1",nr:1,t:"Ein Etikett mit Folgen",blocks:[
+ {type:"fund",wo:"Hier auf der Seite",was:"Bild A, ein Etikett, wie es in vielen T-Shirts steckt. Ohne Buch."},
+ {type:"svg",svg:"<svg viewBox=\"0 0 520 300\" width=\"100%\" style=\"max-width:520px;display:block;margin:6px auto\" role=\"img\" aria-label=\"Bild A: gezeichnetes Etikett aus einem T-Shirt mit der Aufschrift Made in Bangladesh, 100 Prozent Baumwolle, waschen bei 30 Grad\">\n<rect x=\"0\" y=\"0\" width=\"520\" height=\"300\" fill=\"#ECEEF4\"/>\n<path d=\"M150 30 h220 v240 l-20 -14 l-20 14 l-20 -14 l-20 14 l-20 -14 l-20 14 l-20 -14 l-20 14 l-20 -14 l-20 14 l-20 -14 z\" fill=\"#fff\" stroke=\"#27345C\" stroke-width=\"3\"/>\n<line x1=\"150\" y1=\"62\" x2=\"370\" y2=\"62\" stroke=\"#27345C\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/>\n<text x=\"260\" y=\"108\" text-anchor=\"middle\" font-family=\"Gill Sans, Seravek, Avenir Next, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#1A2440\" letter-spacing=\"3\">MADE IN</text>\n<text x=\"260\" y=\"146\" text-anchor=\"middle\" font-family=\"Gill Sans, Seravek, Avenir Next, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#1A2440\" letter-spacing=\"2\">BANGLADESH</text>\n<text x=\"260\" y=\"186\" text-anchor=\"middle\" font-family=\"Avenir Next, sans-serif\" font-size=\"20\" fill=\"#27345C\">100 % Baumwolle</text>\n<rect x=\"196\" y=\"204\" width=\"44\" height=\"34\" fill=\"none\" stroke=\"#27345C\" stroke-width=\"2.5\"/><path d=\"M200 214 q18 -12 36 0\" fill=\"none\" stroke=\"#27345C\" stroke-width=\"2.5\"/><text x=\"218\" y=\"233\" text-anchor=\"middle\" font-size=\"14\" font-family=\"Avenir Next, sans-serif\" fill=\"#27345C\">30</text>\n<path d=\"M262 238 l22 -34 l22 34 z\" fill=\"none\" stroke=\"#27345C\" stroke-width=\"2.5\"/>\n<text x=\"16\" y=\"290\" font-size=\"15\" font-family=\"Avenir Next, sans-serif\" fill=\"#3C4566\">Bild A \u00b7 Etikett (Zeichnung)</text>\n</svg>"},
+ {type:"wahl",id:"w1",q:"<b>a)</b> Beispiel: Ein T-Shirt mit diesem Etikett kostet im Laden fünf Euro. Kann die Person, die es genäht hat, davon gut leben? Tippe auf genau ein Feld.",o:["Ja, bestimmt.","Eher nicht.","Weiß ich nicht."]},
+ {type:"mappe",id:"a1",q:"<b>b)</b> Schreib einen Satz in deine GL-Mappe: Warum hast du so entschieden?",geruest:"Du kannst so beginnen: „Ich glaube …, weil das T-Shirt …“",form:"In Aufgabe 4 kommst du auf deine Antwort zurück.",a:"Hier gibt es kein Richtig oder Falsch. Wichtig ist ein Grund mit „weil“.",krit:["Ich habe einen Grund mit „weil“ geschrieben.","Ich habe einen ganzen Satz geschrieben."]}]},
+{k:"a2",tab:"Aufgabe 2",nr:2,t:"Ein Foto aus einer Textilfabrik (Buch S. 261, M16)",hk:{gut:"Du hast das Datum und den Weg der Kleidung in der Bildunterschrift gefunden.",schwach:"Lies die Bildunterschrift neben dem Foto M16 noch einmal ganz."},blocks:[
+ {type:"fund",wo:"Buch S. 261, M16",was:"Foto „Kinder in einer Textilfabrik“ und die Bildunterschrift rechts daneben"},
+ {type:"html",html:"<div class='auftrag'><b>Schau</b> dir das Foto M16 genau an. <b>Lies</b> die Bildunterschrift rechts daneben. Trag deine Antworten in den Kasten „Beim Lesen notieren“ ein.</div>"},
+ {type:"lesen",et:"a2",f:[
+  {nr:"1",q:"Das Foto wurde aufgenommen am (Tag, Monat, Jahr): ________",ok:[["2017"],["juni","6"]],e:"Das Foto ist vom <b>4. Juni 2017</b>. Es zeigt also nicht die Vergangenheit, sondern unsere Zeit.",h:"Lies die erste und zweite Zeile der Bildunterschrift noch einmal. Schreib Monat und Jahr."},
+  {nr:"2",q:"Ein Großteil der Kleidungsstücke wird verkauft in ________ und anderen europäischen Ländern.",ok:[["deutschland"]],e:"Ein Großteil wird in <b>Deutschland</b> und anderen europäischen Ländern verkauft.",h:"Lies die letzten zwei Zeilen der Bildunterschrift noch einmal."}]},
+ {type:"mappe",id:"a2",q:"<b>Beschreibe</b> das Foto M16 in deiner GL-Mappe mit drei Stichpunkten: 1. Wer arbeitet hier? 2. Was tun die Kinder? 3. Was fällt dir am Arbeitsplatz auf? Stichpunkte genügen.",geruest:"Beispiel für die Form (andere Fabrik): „Wer: Frauen an Webstühlen“",a:"1. Wer: Kinder und Jugendliche, auch ein Mädchen. 2. Was: Sie nähen an Nähmaschinen Kleidung (Textilien). 3. Arbeitsplatz: eng, viele Stoffe und Maschinen dicht nebeneinander, die Kinder sitzen auf einfachen Bänken.",krit:["Ich habe alle drei Fragen beantwortet.","Ich habe nur beschrieben, was zu sehen ist."]},
+ {type:"tipps",list:["Die Bildunterschrift steht rechts neben dem Foto. Sie beginnt mit „Kinder in einer Textilfabrik“.","Wörter, die helfen: Nähmaschine, Stoff, eng, Bank, Kinder, Mädchen, Jungen"]}]},
+{k:"a3",tab:"Aufgabe 3",nr:3,t:"Ist das Problem schon fast gelöst?",hk:{gut:"Du kannst mit Zahlen erklären, warum Kinderarbeit noch nicht gelöst ist.",schwach:"Lies Text B noch einmal und achte auf die Zahl für 2024."},blocks:[
+ {type:"fund",wo:"Hier auf der Seite",was:"Text B mit Zahlen von heute · dazu dein Kasten aus Aufgabe 2"},
+ {type:"vorher",id:"v1",q:"Wie viele Kinder auf der Welt mussten im Jahr 2024 arbeiten?",o:["etwa 1 Million","etwa 14 Millionen","fast 138 Millionen"],aufl:"Es waren <b>fast 138 Millionen Kinder</b>. Im Jahr 2000 waren es noch rund 246 Millionen. (Quelle: ILO und UNICEF, Juni 2025)"},
+ {type:"html",html:"<div class='fakt'><div class='fk'>Text B · Zahlen von heute</div><div class='fx'><b>Kinderarbeit weltweit:</b> Im Jahr 2000 mussten rund 246 Millionen Kinder arbeiten. 2024 waren es fast 138 Millionen. Rund 54 Millionen davon machten gefährliche Arbeit, die ihrer Gesundheit, Sicherheit oder Entwicklung schaden kann.<br><br><b>Unsichere Fabriken:</b> Am 24. April 2013 stürzte bei Dhaka in Bangladesch die Textilfabrik Rana Plaza ein. Mehr als 1.100 Menschen starben. Danach unterschrieben über 200 Textilfirmen ein Abkommen für mehr Brandschutz und sichere Gebäude.</div><div class='fq'>Quellen: ILO und UNICEF, Pressemitteilung Juni 2025 · Bundeszentrale für politische Bildung, April 2018</div></div>"},
+ {type:"mc",id:"a3a",et:"a3",q:"<b>a) Rechne:</b> Bismarcks Krankenversicherung kam 1883. Wie viele Jahre später wurde das Foto M16 aufgenommen? Nimm das Jahr aus deinem Kasten „Beim Lesen notieren“. Genau eine Antwort ist richtig.",o:["134 Jahre","34 Jahre","143 Jahre"],a:0,w:{1:"Nein. Das Foto ist von 2017. Rechne 2017 minus 1883.",2:"Fast. Rechne noch einmal genau: 2017 minus 1883."},e:"2017 − 1883 = 134 Jahre. Mehr als 130 Jahre nach Bismarck müssen Kinder noch immer Kleidung nähen."},
+ {type:"mappe",id:"a3b",q:"<b>b) Erkläre</b> in zwei Sätzen in deiner GL-Mappe: Mia sagt: <b>„Seit 2000 hat sich die Kinderarbeit fast halbiert. Also ist das Problem so gut wie gelöst.“</b> Was übersieht Mia? Nutze eine Zahl aus Text B.",geruest:"Du kannst so beginnen: „Mia übersieht, dass 2024 immer noch … Außerdem …“",a:"Mia übersieht, dass 2024 immer noch fast 138 Millionen Kinder arbeiten mussten, davon rund 54 Millionen in gefährlicher Arbeit. Weniger ist nicht dasselbe wie gelöst.",krit:["Ich habe eine Zahl aus Text B genutzt.","Ich habe zwei ganze Sätze geschrieben."]},
+ {type:"tipps",list:["„Fast halbiert“ heißt: Es sind weniger geworden. Aber wie viele sind es 2024 noch?","Wörter, die helfen: immer noch, Millionen, gefährliche Arbeit, gelöst, weniger"]}]},
+{k:"a4",tab:"Aufgabe 4",nr:4,t:"Stellung nehmen: Ist die soziale Frage heute gelöst?",blocks:[
+ {type:"fund",wo:"Hier auf der Seite",was:"Text B (Aufgabe 3), dein Kasten aus Aufgabe 2 · dazu Bismarcks Sozialversicherung (Buch S. 261, M15)"},
+ {type:"wahl",id:"w4",q:"<b>a)</b> Ist die soziale Frage heute gelöst? Tippe auf genau ein Feld.",o:["ja","nur teilweise","nein"]},
+ {type:"mappe",id:"a4",q:"<b>b) Nimm Stellung</b> zur Frage: <b>Ist die soziale Frage heute gelöst?</b> Schreib drei bis vier Sätze in deine GL-Mappe:<ol style='margin:8px 0 0;padding-left:24px'><li>Deine Antwort aus a).</li><li>Ein Grund für Deutschland heute. Denk an Bismarcks Sozialversicherung (Buch S. 261, M15).</li><li>Ein Grund für Länder wie Bangladesch aus Text B oder M16.</li><li>Was das mit unserer Kleidung zu tun hat. Nimm Antwort 2 aus deinem Kasten.</li></ol>",geruest:"Du kannst so beginnen: „In Deutschland ist die soziale Frage zum Teil gelöst, weil … Aber in Ländern wie Bangladesch …“",a:"Zum Beispiel: Die soziale Frage ist nur teilweise gelöst. In Deutschland sind Arbeiter heute durch die Sozialversicherung abgesichert, die mit Bismarck begann. Aber in Ländern wie Bangladesch nähen sogar Kinder Kleidung, und weltweit mussten 2024 fast 138 Millionen Kinder arbeiten. Ein Großteil dieser Kleidung wird in Deutschland verkauft, also hat das Problem auch mit uns zu tun.",krit:["einen Grund für Deutschland und einen für Bangladesch genannt","den Bezug zu unserer Kleidung hergestellt"]},
+ {type:"tipps",list:["Unterscheide: Deutschland heute und Länder wie Bangladesch heute.","Wörter, die helfen: Sozialversicherung, Kinderarbeit, Textilfabrik, Bangladesch, weltweit, verkauft"]}]},
+{k:"check1",tab:"CHECK + ZEIGEN",t:"CHECK",chk:"check1",blocks:[{type:"check",ck:"check1",
+ form:"Schreib einen Satz in deine GL-Mappe: <b>Warum ist die soziale Frage heute noch nicht gelöst?</b>",
+ geruest:"Satzgerüst: „Die soziale Frage ist noch nicht gelöst, weil …“",
+ muster:"Die soziale Frage ist noch nicht gelöst, weil weltweit noch fast 138 Millionen Kinder arbeiten müssen und Menschen in Ländern wie Bangladesch unter schlechten Bedingungen Kleidung nähen, die auch bei uns verkauft wird.",
+ diag:[[{q:"Was zeigt das Foto M16 (Buch S. 261)?",o:["Kinder nähen 2017 in einer Fabrik in Bangladesch Kleidung.","Kinder arbeiten um 1880 in einer Fabrik in Deutschland.","Erwachsene arbeiten in einer modernen Fabrik mit Robotern."],h:"Sieh dir das Datum in der Bildunterschrift an: Das Foto ist von 2017, nicht von 1880 (Aufgabe 2)."},
+  {q:"Für wen wird ein Großteil der Kleidung aus M16 hergestellt?",o:["für Käufer in Deutschland und anderen europäischen Ländern","nur für Menschen in Bangladesch","für die Kinder selbst"],h:"Lies die letzten Zeilen der Bildunterschrift M16 noch einmal (Aufgabe 2, Frage 2)."}],
+ [{q:"Die Zahl der arbeitenden Kinder ist seit 2000 stark gesunken. Was folgt daraus?",o:["Das Problem ist kleiner geworden, aber nicht gelöst: 2024 arbeiteten noch fast 138 Millionen Kinder.","Das Problem ist gelöst.","Die Zahl ist gestiegen."],h:"Weniger heißt nicht gelöst. Lies Text B in Aufgabe 3 noch einmal."},
+  {q:"Was geschah 2013 bei Rana Plaza in Bangladesch?",o:["Eine Textilfabrik stürzte ein, mehr als 1.100 Menschen starben.","Eine neue, sichere Fabrik wurde eröffnet.","Kinderarbeit wurde weltweit verboten."],h:"Lies Text B in Aufgabe 3, zweiter Absatz."}],
+ [{q:"Warum ist die soziale Frage in Deutschland heute zum Teil gelöst?",o:["Weil es eine Sozialversicherung gibt, die mit Bismarck begann.","Weil es in Deutschland keine Fabriken mehr gibt.","Weil alle Menschen gleich viel verdienen."],h:"Denk an Bismarcks Kranken-, Unfall- und Altersversicherung (Buch S. 261, M15)."},
+  {q:"Welche Aussage passt am besten zur Leitfrage?",o:["In Deutschland ist vieles besser geworden, weltweit ist die soziale Frage nicht gelöst.","Die soziale Frage ist überall gelöst.","Die soziale Frage betrifft nur das Jahr 1880."],h:"Unterscheide Deutschland heute und Länder wie Bangladesch heute (Aufgabe 4)."}]]}]},
+{k:"z5",tab:"Zusatzaufgabe 5",nr:5,z:true,stern:2,zeigen:true,t:"Brief an eine Modefirma",blocks:[
+ {type:"zkopf"},
+ {type:"fund",wo:"Hier auf der Seite",was:"Text B (Aufgabe 3) und deine Beschreibung von M16 (Aufgabe 2)"},
+ {type:"mappe",id:"z5",zeig:true,q:"Die Modefirma „Nahtlos“ ist ausgedacht. Sie lässt T-Shirts in Bangladesch nähen. Schreib einen Brief an die Firma in deine GL-Mappe, fünf bis sechs Sätze. <b>Fordere</b> zwei Dinge, die sich in ihren Fabriken ändern sollen, und <b>begründe</b> jede Forderung. Schreibe in ganzen Sätzen.",geruest:"Du kannst so beginnen: „Sehr geehrte Damen und Herren, ich fordere, dass in Ihren Fabriken … , weil …“",a:"Ein guter Brief nennt zwei klare Forderungen (zum Beispiel: keine Kinder beschäftigen, sichere Gebäude mit Brandschutz) und begründet jede mit einem Fakt aus Text B oder M16.",krit:["zwei Forderungen mit Begründung","mindestens ein Fakt aus Text B oder M16"]},
+ {type:"zeigen2",nr:5}]},
+{k:"z6",tab:"Zusatzaufgabe 6",nr:6,z:true,stern:3,t:"Sollte man von Kindern genähte Kleidung kaufen?",blocks:[
+ {type:"fund",wo:"Buch S. 261",was:"Aufgabe 4 b) unter M16"},
+ {type:"mappe",id:"z6",q:"Bearbeite Buch S. 261, Aufgabe 4 b): <b>Sollte man von Kindern genähte Kleidung kaufen?</b> Nimm Stellung in vier bis fünf Sätzen in deiner GL-Mappe. Nenne zwei Gründe und schreib am Ende dein Urteil in einem Satz. Schreibe in ganzen Sätzen.",geruest:"Du kannst so beginnen: „Ich finde, man sollte … , weil … Ein weiterer Grund ist …“",a:"Prüfe: Hast du zwei Gründe genannt, zum Beispiel die Gefahr für die Gesundheit der Kinder (Text B) und dass sie nicht zur Schule gehen können? Steht am Ende ein klares Urteil?",krit:["zwei Gründe genannt","ein Urteil im letzten Satz"]}]},
+{k:"z7",tab:"Zusatzaufgabe 7",nr:7,z:true,stern:1,t:"Damals oder heute?",blocks:[
+ {type:"fund",wo:"Hier auf der Seite",was:"Text B (Aufgabe 3) · dazu Buch S. 259–261, M10–M16"},
+ {type:"assign",id:"z7as",et:"z",rot:"Lies bei den rot markierten Aussagen noch einmal Text B und Buch S. 261, M15 und M16.",q:"Tippe bei jeder Aussage auf das Feld, zu dem sie gehört. Tippe dann auf „Prüfen“. Jede Aussage gehört zu genau einem Feld.",items:[
+  ["Der Reichskanzler führt eine Krankenversicherung für Arbeiter ein.","Damals: Deutschland um 1880"],
+  ["Ein Großteil der Kleidung aus der Fabrik wird in Europa verkauft.","Heute: weltweit"],
+  ["In einer eingestürzten Textilfabrik sterben mehr als 1.100 Menschen.","Heute: weltweit"],
+  ["Fast 138 Millionen Kinder müssen arbeiten.","Heute: weltweit"],
+  ["Mit den Sozialistengesetzen geht der Staat gegen Vereine und Parteien der Arbeiterbewegung vor.","Damals: Deutschland um 1880"]],
+  cats:["Damals: Deutschland um 1880","Heute: weltweit"],e:"Bismarcks Gesetze gehören in die Zeit ab 1878 (Buch S. 261, M15). Rana Plaza (2013), M16 (2017) und die Zahl für 2024 gehören zu heute."},
+ {type:"mappe",id:"z7",q:"Zeichne eine Tabelle mit zwei Spalten in deine GL-Mappe: „Damals: Deutschland um 1880“ und „Heute: weltweit“. Trag in jede Spalte zwei Beispiele ein. Stichpunkte genügen.",geruest:"Beispiel für die erste Zeile: „Kinderarbeit in Fabriken | Kinder nähen Kleidung (M16, 2017)“",a:"Damals: Kinderarbeit in Fabriken (Buch S. 257, M7), Krankenversicherung ab 1883. Heute: Kinder nähen Kleidung (M16), Fabrikeinsturz Rana Plaza 2013, fast 138 Millionen arbeitende Kinder (2024).",krit:["zwei Spalten mit Überschrift","je zwei Beispiele"]}]},
+{k:"z8",tab:"Zusatzaufgabe 8",nr:8,z:true,stern:2,t:"Wo arbeiten die meisten Kinder?",blocks:[
+ {type:"fund",wo:"Hier auf der Seite",was:"Fakt C"},
+ {type:"vorher",id:"v2",q:"In welchem Bereich arbeiten weltweit die meisten Kinder?",o:["in Fabriken","in der Landwirtschaft","in Geschäften"],aufl:"In der <b>Landwirtschaft</b>: Dort arbeiten 61 Prozent aller Kinder, die Kinderarbeit leisten müssen. (Quelle: ILO und UNICEF, Juni 2025)"},
+ {type:"html",html:"<div class='fakt'><div class='fk'>Fakt C · Wo Kinder arbeiten müssen (2024)</div><div class='fx'>61 Prozent der Kinder, die arbeiten müssen, arbeiten in der Landwirtschaft. Fast zwei Drittel aller arbeitenden Kinder, rund 87 Millionen, leben in Afrika südlich der Sahara.</div><div class='fq'>Quelle: ILO und UNICEF, Pressemitteilung Juni 2025</div></div>"},
+ {type:"mappe",id:"z8",q:"Schreib zwei Sätze in deine GL-Mappe: Was hat dich an Fakt C überrascht? Warum zeigt Fakt C, dass Kinderarbeit nicht nur ein Problem der Kleidung ist? Schreibe in ganzen Sätzen.",geruest:"Du kannst so beginnen: „Mich hat überrascht, dass … Kinderarbeit gibt es nicht nur bei Kleidung, denn …“",a:"Zum Beispiel: Mich hat überrascht, dass die meisten Kinder in der Landwirtschaft arbeiten. Kinderarbeit gibt es also auch bei Lebensmitteln und nicht nur in Textilfabriken.",krit:["Fakt C genutzt","zwei ganze Sätze"]}]},
+{k:"z9",tab:"Zusatzaufgabe 9",nr:9,z:true,stern:1,t:"Quizfragen für die Klasse",blocks:[
+ {type:"fund",wo:"Hier auf der Seite und im Buch",was:"Aufgaben 1–4 und Buch S. 259–261"},
+ {type:"mappe",id:"z9",q:"Schreib fünf Quizfragen zur sozialen Frage damals und heute mit Lösung in deine GL-Mappe. Wenn du fertig bist, schreib weitere. Schreibe in ganzen Sätzen.",geruest:"Beispiel (anderes Thema): „Wann begann die Industrialisierung in Deutschland? – Etwa ab 1835.“",a:"Fertig? Tausche deine Fragen mit jemandem, der auch fertig ist, und beantwortet sie gegenseitig.",krit:["fünf Fragen mit Lösung","mindestens eine Warum-Frage"]}]},
+{k:"quiz",tab:"Abschlussquiz",t:"Abschlussquiz",quiz:true,blocks:[
+ {type:"html",html:"<p>Sechs Fragen. Je Frage ist genau eine Antwort richtig. Tippe auf eine Antwort und dann auf „Prüfen“. Danach siehst du dein Ergebnis.</p>"},
+ {type:"mc",id:"q1",et:"quiz",q:"Aus welchem Jahr stammt das Foto M16 (Buch S. 261)?",o:["2017","1883","1990"],a:0,w:{1:"Nein. 1883 kam die Krankenversicherung. Das Foto ist aus unserer Zeit (Aufgabe 2).",2:"Nein. Lies das Datum in der Bildunterschrift M16 noch einmal."},e:"Das Foto ist vom 4. Juni 2017."},
+ {type:"mc",id:"q2",et:"quiz",q:"Wie viele Kinder mussten 2024 weltweit arbeiten?",o:["fast 138 Millionen","rund 246 Millionen","rund 1.100"],a:0,w:{1:"Nein. 246 Millionen waren es im Jahr 2000 (Text B).",2:"Nein. Mehr als 1.100 Menschen starben 2013 bei Rana Plaza (Text B)."},e:"Fast 138 Millionen (ILO und UNICEF, 2025)."},
+ {type:"mc",id:"q3",et:"quiz",q:"Die Kinderarbeit ist seit 2000 stark gesunken. Ist das Problem damit gelöst?",o:["Nein, 2024 mussten noch fast 138 Millionen Kinder arbeiten.","Ja, weil sie gesunken ist.","Ja, weil es nur noch in Bangladesch Kinderarbeit gibt."],a:0,w:{1:"Nein. Weniger heißt nicht gelöst (Aufgabe 3).",2:"Nein. Kinderarbeit gibt es in vielen Ländern, die meisten Kinder arbeiten in Afrika südlich der Sahara (Fakt C)."},e:"Weniger ist nicht dasselbe wie gelöst."},
+ {type:"mc",id:"q4",et:"quiz",q:"Was hat die Kleidung aus M16 mit uns zu tun?",o:["Ein Großteil davon wird in Deutschland und anderen europäischen Ländern verkauft.","Nichts, sie wird nur in Asien verkauft.","Sie wird in Deutschland genäht."],a:0,w:{1:"Nein. Lies die Bildunterschrift M16 noch einmal.",2:"Nein. Sie wird in Bangladesch genäht (M16)."},e:"So steht es in der Bildunterschrift M16."},
+ {type:"mc",id:"q5",et:"quiz",q:"Was geschah am 24. April 2013 bei Dhaka in Bangladesch?",o:["Die Textilfabrik Rana Plaza stürzte ein, mehr als 1.100 Menschen starben.","Bangladesch verbot alle Fabriken.","Die erste Krankenversicherung wurde eingeführt."],a:0,w:{1:"Nein. Lies Text B, zweiter Absatz.",2:"Nein. Die Krankenversicherung führte Bismarck 1883 in Deutschland ein."},e:"Danach unterschrieben über 200 Textilfirmen ein Abkommen für sichere Gebäude."},
+ {type:"mc",id:"q6",et:"quiz",q:"Welche Antwort auf die Leitfrage „Ist die soziale Frage heute gelöst?“ passt am besten?",o:["Nur teilweise: In Deutschland gibt es eine Sozialversicherung, weltweit ist die soziale Frage nicht gelöst.","Ja, überall.","Nein, in Deutschland hat sich seit 1880 nichts verändert."],a:0,w:{1:"Nein. Kinderarbeit und unsichere Fabriken gibt es heute noch (Text B).",2:"Nein. In Deutschland gibt es seit Bismarck eine Sozialversicherung (Buch S. 261, M15)."},e:"Unterscheide Deutschland und die Welt."},
+ {type:"result"}]}
+],
+etappen:[{k:"a2",n:"Aufgabe 2",wo:"Buch S. 261, M16"},{k:"a3",n:"Aufgabe 3",wo:"Text B in Aufgabe 3"},{k:"quiz",n:"Abschlussquiz",wo:"Aufgabe 2 bis 4"}]
+};
+
+</script>
+<script>(function(){
+"use strict";
+var C=window.LS,KEY="ls_"+C.id,S,ST=C.stations,KS=ST.map(function(s){return s.k;}),CK1=KS.indexOf("check1"),CK2=KS.indexOf("check2"),QZ=ST.length-1;
+function fck(){return {state:"weiss",tries:0,done:false,satz:0};}
+function fresh(){return {st:0,t:Date.now(),ans:{},first:{},inp:{},mappe:{},krit:{},seen:{},done:{},check1:fck(),check2:fck(),help:false,full:null,gezeigt:{},pos:{},sel:{}};}
+var nav="navigate";try{var e=performance.getEntriesByType("navigation")[0];if(e)nav=e.type;else if(performance.navigation)nav=["navigate","reload","back_forward"][performance.navigation.type]||"navigate";}catch(x){}
+var store=true;
+try{if(nav==="navigate")sessionStorage.removeItem(KEY);var r=sessionStorage.getItem(KEY);S=r?JSON.parse(r):fresh();if(!S.t||Date.now()-S.t>3*3600*1000)S=fresh();}catch(x){store=false;S=fresh();}
+function save(){S.t=Date.now();if(!store)return;try{sessionStorage.setItem(KEY,JSON.stringify(S));}catch(x){}}
+function $(s,el){return (el||document).querySelector(s);}
+function h(tag,a,html){var el=document.createElement(tag);if(a)for(var k in a){if(k==="cls")el.className=a[k];else if(k.slice(0,2)==="on")el.addEventListener(k.slice(2),a[k]);else if(a[k]!=null)el.setAttribute(k,a[k]);}if(html!=null)el.innerHTML=html;return el;}
+function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+var MAPPE='<svg width="30" height="26" viewBox="0 0 30 26" aria-hidden="true"><path d="M2 6h9l2 3h15v15H2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M16 21l8-8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>';
+var BUCH='<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5c3-1.4 6-1.4 9 0v15c-3-1.4-6-1.4-9 0zM12 5c3-1.4 6-1.4 9 0v15c-3-1.4-6-1.4-9 0z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>';
+var HAND='<svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12V5.2a1.4 1.4 0 0 1 2.8 0V11m0-6.8V4a1.4 1.4 0 0 1 2.8 0v7m0-6a1.4 1.4 0 0 1 2.8 0v6.5m0-3.5a1.4 1.4 0 0 1 2.8 0v6.3c0 4-2.7 7.2-6.6 7.2-2.3 0-3.7-.8-5.1-2.6l-3.1-4c-.6-.8-.4-1.8.4-2.3.7-.4 1.6-.3 2.2.4L8 15.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+var HAKEN='<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5L19.5 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+var WEG='<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="14" y="14" width="7" height="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 6.5h4.5a3 3 0 0 1 3 3V14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+function kreis(on,ani){return '<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true" class="'+(ani&&on?"hakani":"")+'"><circle cx="15" cy="15" r="13" fill="'+(on?"#0B6B33":"none")+'" stroke="'+(on?"#0B6B33":"#47525F")+'" stroke-width="2"/>'+(on?'<path d="M9 15.5l4 4 8-9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>':'')+'</svg>';}
+function toast(t){var x=$("#toast");x.textContent=t;x.className="show";clearTimeout(toast.t);toast.t=setTimeout(function(){x.className="";},3400);}
+/* ---------- Ampelrahmen (fest) ---------- */
+var amp=h("div",{id:"ampel"});document.body.appendChild(amp);
+var bar=h("div",{id:"ampelbar"});document.body.appendChild(bar);
+bar.innerHTML='<div class="zeile1"><span id="zst" aria-live="polite"></span><span id="kurz"></span></div><div class="zeile2"><button type="button" class="bk voll" id="ueberk">'+WEG+'Übersicht</button><div id="schritt"><span id="stxt"></span><span class="balken"><i id="sbal"></i><b id="smark1" title="CHECK 1"></b><b id="smark2" title="CHECK 2"></b></span></div><span id="erledigt"></span><button type="button" class="bk" id="hilfek">Ich brauche Hilfe</button></div>';
+$("#kurz").textContent=C.kurz;
+var full=h("div",{id:"vollbild",role:"dialog"});document.body.appendChild(full);
+function curCk(){return (CK2>=0&&S.st>CK1)?"check2":"check1";}
+function state(){if(S.help)return "rot";var c=curCk(),st=S[c].state;if(st==="rot")return "rot";if(st==="gruen")return "gruen";return "weiss";}
+function ampel(){var z=state();amp.className=z;bar.className=z;
+ $("#zst").innerHTML=z==="rot"?"<b>?</b> HILFE":(z==="gruen"?"<b>✓</b> FERTIG":"<b>•••</b> ARBEITE");
+ $("#hilfek").textContent=S.help?"Hilfe erledigt":"Ich brauche Hilfe";
+ if(S.full&&S.full===z&&z!=="weiss"){full.className="zeigen "+z;full.innerHTML='<div class="vsym">'+(z==="rot"?"?":"✓")+'</div><div class="vwort">'+(z==="rot"?"HILFE":"FERTIG")+'</div><p class="vtxt">'+(z==="rot"?"Arbeite leise an der nächsten Aufgabe weiter, bis ich da bin.":"Check geschafft. Arbeite weiter.")+'</p><p class="vinfo" id="vinfo"></p><button type="button" class="vbtn" id="verkl">Verkleinern</button>';
+  $("#verkl").addEventListener("click",function(ev){ev.stopPropagation();S.full=null;save();ampel();});
+  full.onclick=function(){$("#vinfo").textContent="Check-Frage: "+C.checkFrage[curCk()]+" · Mein Satz steht in der GL-Mappe.";};}
+ else{full.className="";full.innerHTML="";}}
+function vollbild(z){S.full=z;save();ampel();}
+$("#hilfek").addEventListener("click",function(){if(S.help){S.help=false;S.full=null;save();ampel();return;}$("#huerde").className="dlg zeigen";});
+$("#tipp1j").addEventListener("click",function(){$("#huerde").className="dlg";var t=document.querySelector("details.tp");if(t){t.open=true;t.scrollIntoView({block:"center"});}else toast("Auf diesem Bildschirm gibt es keinen Tipp. Lies den Auftrag noch einmal.");});
+$("#hilfej").addEventListener("click",function(){$("#huerde").className="dlg";S.help=true;save();vollbild("rot");});
+function lock(){try{if(navigator.wakeLock&&document.visibilityState==="visible")navigator.wakeLock.request("screen").catch(function(){});}catch(x){}}
+document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")lock();});lock();
+/* ---------- Aufgaben zaehlen (sachliche Fassung) ---------- */
+var UNITS=[];ST.forEach(function(s,i){(s.blocks||[]).forEach(function(b){if(b.type==="mappe"){if(!b.frei)UNITS.push({s:i,id:"m_"+b.id,kind:"mappe"});}else if(b.type==="lesen")b.f.forEach(function(f,fi){UNITS.push({s:i,id:"l_"+fi,kind:"buch"});});else if(b.type==="wahl"||b.type==="vorher"||b.type==="zeit")UNITS.push({s:i,id:b.id,kind:"wahl"});else if(["mc","assign"].indexOf(b.type)>=0)UNITS.push({s:i,id:b.id,kind:"auf"});else if(b.type==="check")UNITS.push({s:i,id:b.ck,kind:"chk"});});});
+function unitDone(u){if(u.kind==="mappe")return !!S.mappe[u.id.slice(2)];if(u.kind==="buch")return !!(S.ans[u.id]&&S.ans[u.id].p);if(u.kind==="chk")return S[u.id].done;return !!S.ans[u.id];}
+function stationOk(i){var ok=true;UNITS.forEach(function(u){if(u.s===i&&!unitDone(u))ok=false;});return ok&&!!S.seen[i];}
+function leisten(){var n=ST.length,dn=0;for(var i=0;i<n;i++)if(stationOk(i))dn++;
+ $("#stxt").textContent="Schritt "+(S.st+1)+" von "+n;$("#sbal").style.width=Math.round(dn/n*100)+"%";$("#smark1").style.left="calc("+((CK1+1)/n*100)+"% - 2px)";if(CK2<0)$("#smark2").style.display="none";else $("#smark2").style.left="calc("+((CK2+1)/n*100)+"% - 2px)";
+ var e=UNITS.filter(unitDone).length;$("#erledigt").textContent=C.punkte?"Punkte: "+punkte():"Erledigt: "+e+" von "+UNITS.length+" Aufgaben";}
+function punkte(){var p=0;UNITS.forEach(function(u){if(u.kind==="auf"){var f=S.first[u.id],a=S.ans[u.id];if(f){p+=f.p*2;if(a&&a.p>f.p)p+=a.p-f.p;}}else if(u.kind==="mappe"){if(unitDone(u))p+=3;}else if(u.kind==="buch"){if(unitDone(u))p+=2;}else if(u.kind==="chk"){if(unitDone(u))p+=3;}else if(unitDone(u))p+=1;});Object.keys(S.krit).forEach(function(k){if(S.krit[k])p+=1;});return p;}
+/* ---------- Navigation ---------- */
+function unlocked(i){if(i<=CK1)return true;if(CK2<0||i<=CK2)return S.check1.done;return S.check2.done;}
+function blockReason(i){var m=null;UNITS.forEach(function(u){if(m||u.s!==i||unitDone(u))return;if(u.kind==="mappe")m="Erst den Auftrag für deine GL-Mappe erledigen und „Steht in meiner GL-Mappe“ tippen.";else if(u.kind==="buch")m="Erst die Fragen im Kasten „Beim Lesen notieren“ richtig beantworten. Du brauchst dazu das Buch.";else if(u.kind==="chk")m="Erst den Check machen: Satz in deine GL-Mappe, dann drei Fragen.";else if(u.kind==="wahl")m="Tippe zuerst bei a) auf ein Feld.";else m="Erst alle Aufgaben auf diesem Bildschirm bearbeiten und „Prüfen“ tippen.";});return m;}
+function nextOpen(){for(var i=0;i<ST.length;i++){if(!stationOk(i))return i;}return ST.length-1;}
+function go(i){S.st=i;S.seen[i]=1;save();render();window.scrollTo(0,0);}
+function weiter(){if(S.st>=QZ)return;if(ST[S.st].z){go(S.st+1);return;}var m=blockReason(S.st);if(m){toast(m);return;}if(!unlocked(S.st+1)){toast("Erst den Check machen.");return;}go(S.st+1);}
+function unten(){var u=$("#unten");u.innerHTML="";var z=h("button",{type:"button",cls:"nb"},"← Zurück");z.disabled=S.st===0;z.addEventListener("click",function(){if(S.st>0)go(S.st-1);});
+ var w=h("button",{type:"button",cls:"nb"},"Weiter →");w.disabled=S.st>=QZ;w.addEventListener("click",weiter);u.appendChild(z);u.appendChild(w);}
+function uebersicht(){var b=$("#ueberbox");b.innerHTML='<h3>Übersicht</h3><p class="klein">✓ = erledigt. Du kannst zu erledigten Stationen zurückspringen.</p>';var ul=h("ul",{cls:"ul"});var no=nextOpen();var lastTeil=null,zh=false;
+ ST.forEach(function(s,i){if(s.teil&&s.teil!==lastTeil){lastTeil=s.teil;ul.appendChild(h("li",{cls:"th"},C.teile[s.teil]));}
+  if(s.z&&!zh){zh=true;ul.appendChild(h("li",{cls:"th"},"Zusatzaufgaben für Schnelle"));}
+  var ok=stationOk(i);var erreichbar=(i<=no||ok||S.seen[i])&&unlocked(i);var li=h("li");
+  var label=s.tab+(s.stern?' <span class="st" aria-label="'+s.stern+(s.stern===1?' Stern':' Sterne')+'">'+"★".repeat(s.stern)+'</span>':"")+(s.zeigen?" (mit ZEIGEN)":"")+(s.chk&&S[s.chk].state==="rot"?" · ? Hilfe nötig":"")+(s.chk&&S[s.chk].state==="gruen"?" · ✓ geschafft":"");
+  var bt=h("button",{type:"button",cls:"ueb"},'<span class="ha">'+(ok?"✓":"")+'</span><span>'+label+(erreichbar?"":" <span class='klein'>(öffnet sich später)</span>")+'</span>'+(i===S.st?'<span class="hier">Du bist hier</span>':''));
+  bt.disabled=!erreichbar;bt.addEventListener("click",function(){$("#ueber").className="dlg";go(i);});li.appendChild(bt);ul.appendChild(li);});
+ b.appendChild(ul);var nb=h("button",{type:"button",cls:"btn sec"},"Neu an diesem iPad?");nb.addEventListener("click",function(){$("#ueber").className="dlg";$("#frage").className="dlg zeigen";});b.appendChild(nb);
+ var cl=h("button",{type:"button",cls:"btn"},"Schließen");cl.addEventListener("click",function(){$("#ueber").className="dlg";});b.appendChild(cl);$("#ueber").className="dlg zeigen";}
+$("#ueberk").addEventListener("click",uebersicht);
+var hkUpd=null;
+function render(){var s=ST[S.st];S.seen[S.st]=1;var m=$("#main");m.innerHTML="";var sec=h("section",{cls:"bericht"});
+ var nrTxt=s.chk?HAKEN:(s.nr?String(s.nr):(s.quiz?"Q":"M"));
+ var teilTxt=s.z?"Zusatzaufgaben für Schnelle":(s.chk?"CHECK + ZEIGEN":(s.quiz?"Abschlussquiz":(s.nr?C.teilname:"Mappen-Kopf")));
+ sec.appendChild(h("div",{cls:"bkopf"},'<div class="bnr'+(s.z?" z":"")+'">'+nrTxt+'</div><div class="bteil">'+teilTxt+'</div>'));
+ var inh=h("div",{cls:"binh"});sec.appendChild(inh);
+ inh.appendChild(h("h2",null,(s.nr?(s.z?"Zusatzaufgabe ":"Aufgabe ")+s.nr+" · ":"")+s.t+(s.stern?' <span class="st" aria-label="'+s.stern+(s.stern===1?' Stern':' Sterne')+'">'+"★".repeat(s.stern)+'</span>':"")));
+ hkUpd=null;(s.blocks||[]).forEach(function(b,bi){inh.appendChild(block(b,s,bi));});
+ if(s.hk)inh.appendChild(hkBox(s));
+ if(s.z){var wq=h("button",{type:"button",cls:"btn ol",style:"margin-top:16px"},"Weiter zum Abschlussquiz");wq.addEventListener("click",function(){go(QZ);});inh.appendChild(wq);}
+ m.appendChild(sec);document.body.classList.toggle("innen",S.st>0&&S.st<QZ);ampel();unten();leisten();save();}
+function upd(){leisten();if(hkUpd)hkUpd();save();}
+function etW(et){var p=0,mx=0;Object.keys(S.first).forEach(function(k){var f=S.first[k];if(f.e===et){p+=f.p;mx+=f.m;}});return [p,mx];}
+function bMax(b){if(b.type==="lesen")return b.f.length;if(b.type==="mc")return 1;if(b.type==="faelle")return b.cases.filter(function(c){return !c.bsp;}).length;if(b.type==="treppe")return b.felder.length;if(b.items)return b.items.length;return 0;}
+function etMax(et){var mx=0;ST.forEach(function(s){(s.blocks||[]).forEach(function(b){if(b.et===et)mx+=bMax(b);});});return mx;}
+function haken(et){var v=etW(et),mx=etMax(et);if(v[1]<mx)return null;var r=v[0]/mx;return r>=1?3:r>=.75?2:r>=.4?1:0;}
+function hkBox(s){var w=h("div");var last=-1;hkUpd=function(){var n=haken(s.k);if(n==null){w.innerHTML="";return;}var t=n===3?s.hk.gut:(n>=1?s.hk.gut+" "+s.hk.schwach:s.hk.schwach);w.innerHTML='<div class="hk" aria-label="'+n+' von 3 Häkchen">'+kreis(n>0,last!==n)+kreis(n>1,last!==n)+kreis(n>2,last!==n)+'<span class="sat">'+t+'</span></div>';last=n;};hkUpd();return w;}
+/* ---------- Bausteine ---------- */
+function block(b,s,bi){var w=h("div");var t=b.type;
+ if(t==="html"){w.innerHTML=b.html;return w;}
+ if(t==="fund"){w.className="fund";w.innerHTML=BUCH+'<span><b>'+b.wo+'</b> · '+b.was+'</span>';return w;}
+ if(t==="mappe")return mappe(b,w);
+ if(t==="tipps"){var r=h("div",{cls:"tipprow"});b.list.forEach(function(x,i){r.appendChild(h("details",{cls:i===0?"tp":""},"<summary>Tipp "+(i+1)+"</summary><div class='tippt'>"+x+"</div>"));});w.appendChild(r);return w;}
+ if(t==="mc")return mc(b,w);
+ if(t==="assign")return assign(b,w);
+ if(t==="lesen")return lesen(b,w);
+ if(t==="wahl")return wahl(b,w);
+ if(t==="check")return checkStation(b,w);
+ if(t==="result")return result(w);
+ if(t==="bild"){w.innerHTML='<figure class="bild"><img src="'+C.img[b.src]+'" alt="'+b.alt+'"><figcaption>'+b.cap+'</figcaption></figure>';return w;}
+ if(t==="svg"){w.className="grafik";w.innerHTML=b.svg;return w;}
+ if(t==="vorher")return vorher(b,w);
+ if(t==="zeit")return zeitregler(b,w);
+ if(t==="weiter"){w.innerHTML='<a class="btn weiterlink" href="'+C.next.url+'">'+C.next.txt+'</a>';return w;}
+ if(t==="neu"){var nb=h("button",{type:"button",cls:"btn link"},"Neu an diesem iPad?");nb.addEventListener("click",function(){$("#frage").className="dlg zeigen";});w.appendChild(nb);return w;}
+ if(t==="zkopf"){w.className="zkopf";w.innerHTML='<p><b>Zusatzaufgaben für Schnelle</b></p><p>Wer schon fertig ist, bearbeitet diese Zusatzaufgaben der Reihe nach in der GL-Mappe.</p><div class="sternerkl">Die Sterne zeigen, wie schwer eine Aufgabe ist: ★ machbar · ★★ schwerer · ★★★ am schwersten.</div>';return w;}
+ if(t==="zeigen2")return zeigenBox("Melde dich und zeig Aufgabe "+b.nr+" in deiner GL-Mappe. Arbeite weiter, bis deine Lehrkraft kommt.","z"+b.nr,"z"+b.nr,w);
+ return w;}
+function zeigenBox(text,key,mappeId,w){w.appendChild(h("div",{cls:"zeigen"},'<div class="zl">'+HAND+'ZEIGEN</div><div class="zr">'+text+'</div>'));
+ var ok=mappeId?!!S.mappe[mappeId]:S[key].done;var bt=h("button",{type:"button",cls:"btn"+(S.gezeigt[key]?" sec":"")},S.gezeigt[key]?"✓ Ich habe es gezeigt":"Ich habe es gezeigt");bt.disabled=!ok&&!S.gezeigt[key];
+ bt.addEventListener("click",function(){S.gezeigt[key]=1;bt.textContent="✓ Ich habe es gezeigt";bt.className="btn sec";upd();});w.appendChild(bt);
+ if(!ok)w.appendChild(h("p",{cls:"klein"},mappeId?"Der Knopf wird aktiv, wenn dein Eintrag in der GL-Mappe steht.":"Der Knopf wird aktiv, wenn du den Check gemacht hast."));w.zbt=bt;return w;}
+function mappe(b,w){var done=!!S.mappe[b.id];w.className="mappe"+(done?" done":"");
+ w.innerHTML='<div class="mk">'+MAPPE+'<span>In deine GL-Mappe</span>'+(b.frei?'<span class="frei">freiwillig</span>':'')+'</div><div class="mq">'+b.q+'</div>'+(b.geruest?'<div class="geruest">'+b.geruest+(b.id!=="kopf"?' <span class="klein">Du kannst auch eigene Sätze schreiben.</span>':'')+'</div>':'')+(b.form?'<p class="klein">'+b.form+'</p>':'');
+ var bt=h("button",{type:"button",cls:"btn"+(done?" sec":"")},done?"✓ Steht in meiner GL-Mappe":"Steht in meiner GL-Mappe");w.appendChild(bt);
+ var ms=h("div",{cls:"muster"});if(b.a){ms.innerHTML="<b>Zum Vergleichen:</b> "+b.a;if(b.krit){var kr=h("div",{cls:"krit"},"<b>Prüf deinen Eintrag:</b>");b.krit.forEach(function(k,kn){var id="k_"+b.id+kn;var lab=h("label",null,'<input type="checkbox" id="'+id+'"'+(S.krit[id]?" checked":"")+'> '+k);lab.querySelector("input").addEventListener("change",function(ev){S.krit[id]=ev.target.checked?1:0;upd();});kr.appendChild(lab);});ms.appendChild(kr);}}
+ ms.style.display=done&&b.a?"block":"none";w.appendChild(ms);
+ bt.addEventListener("click",function(){S.mappe[b.id]=1;w.className="mappe done";bt.textContent="✓ Steht in meiner GL-Mappe";bt.className="btn sec";if(b.a)ms.style.display="block";var zb=document.querySelector(".zeigen + .btn");if(zb&&b.zeig){zb.disabled=false;var hint=zb.nextSibling;if(hint)hint.remove();}upd();});return w;}
+function record(id,p,m,et){if(S.first[id]==null&&et)S.first[id]={p:p,m:m,e:et};S.ans[id]={p:p,m:m};upd();}
+function fb(w,ok,txt){var f=w.querySelector(":scope > .fb");if(!f){f=h("div",{cls:"fb"});w.appendChild(f);}f.className="fb "+(ok?"ok":"no");f.innerHTML=(ok?"<b>✓ Richtig.</b> ":"<b>✗ Noch nicht.</b> ")+txt;}
+function mc(b,w){w.appendChild(h("div",{cls:"q"},b.q));var opts=shuf(b.o.map(function(o,i){return {t:o,i:i};}));var sel=null;var box=h("div",{cls:"opts"});
+ opts.forEach(function(o){var ob=h("button",{type:"button",cls:"opt"},o.t);ob.addEventListener("click",function(){sel=o.i;box.querySelectorAll(".opt").forEach(function(x){x.classList.remove("sel");x.setAttribute("aria-pressed","false");});ob.classList.add("sel");ob.setAttribute("aria-pressed","true");});box.appendChild(ob);});w.appendChild(box);
+ var pb=h("button",{type:"button",cls:"btn sec"},"Prüfen");pb.addEventListener("click",function(){if(sel==null){toast("Tippe zuerst auf eine Antwort.");return;}var good=sel===b.a;record(b.id,good?1:0,1,b.et);fb(w,good,good?b.e:(b.w&&b.w[sel]?b.w[sel]:"Lies noch einmal nach und prüfe neu."));});w.appendChild(pb);
+ if(S.ans[b.id])fb(w,S.ans[b.id].p>0,S.ans[b.id].p>0?b.e:"Tippe eine andere Antwort an und prüfe noch einmal.");return w;}
+function assign(b,w){w.appendChild(h("div",{cls:"q"},b.q));var cur={};var tb=h("table",{cls:"tafel"});
+ b.items.forEach(function(it,i){var tr=h("tr");tr.dataset.i=i;tr.appendChild(h("td",{cls:"tw"},it[0]));var td=h("td");b.cats.forEach(function(c){var cb=h("button",{type:"button",cls:"cat"},c);cb.addEventListener("click",function(){cur[i]=c;td.querySelectorAll(".cat").forEach(function(x){x.classList.remove("sel");});cb.classList.add("sel");});td.appendChild(cb);});tr.appendChild(td);tb.appendChild(tr);});
+ w.appendChild(tb);var pb=h("button",{type:"button",cls:"btn sec"},"Prüfen");pb.addEventListener("click",function(){if(Object.keys(cur).length<b.items.length){toast("Tippe zuerst bei jeder Aussage auf ein Feld.");return;}var p=0;tb.querySelectorAll("tr").forEach(function(r){var i=+r.dataset.i;var ok=cur[i]===b.items[i][1];if(ok)p++;r.className=ok?"ok":"no";var mk=r.querySelector(".mk2");if(!mk){mk=h("div",{cls:"klar mk2"});r.querySelector(".tw").appendChild(mk);}mk.innerHTML=ok?"<b>✓ richtig</b>":"<b>✗ noch nicht richtig</b>";});
+  record(b.id,p,b.items.length,b.et);fb(w,p===b.items.length,p+" von "+b.items.length+" richtig. "+(p<b.items.length?b.rot+" ":"")+b.e);});w.appendChild(pb);
+ if(S.ans[b.id])fb(w,S.ans[b.id].p===S.ans[b.id].m,"Schon bearbeitet ("+S.ans[b.id].p+" von "+S.ans[b.id].m+"). "+b.e);return w;}
+function norm(t){return (t||"").toLowerCase().replace(/[„“"'.,!?()\-]/g," ").replace(/\s+/g," ").trim();}
+function lesen(b,w){w.className="lesen";w.innerHTML='<div class="lt">'+BUCH+'<span>Beim Lesen notieren</span></div>';
+ b.f.forEach(function(f,fi){var k="l_"+fi;var d=h("div",{cls:"lf"});d.appendChild(h("label",{"for":"in"+k},(f.nr||(fi+1))+". "+f.q));var row=h("div",{cls:"lrow"});
+  var inp=h("input",{id:"in"+k,type:"text",autocomplete:"off",autocapitalize:"off",spellcheck:"false"});inp.value=S.inp[k]||"";row.appendChild(inp);
+  var pb=h("button",{type:"button",cls:"btn sec"},"Prüfen");row.appendChild(pb);d.appendChild(row);var out=h("div");d.appendChild(out);
+  function pr(){var v=norm(inp.value);S.inp[k]=inp.value;var ok=f.ok.every(function(gr){return gr.some(function(o){return v.indexOf(o)>=0;});});record(k,ok?1:0,1,b.et);
+   out.innerHTML='<div class="fb '+(ok?"ok":"no")+'">'+(ok?"<b>✓ Richtig.</b> "+f.e:"<b>✗ Noch nicht.</b> "+f.h)+'</div>';}
+  pb.addEventListener("click",function(){if(!inp.value.trim()){toast("Trag zuerst deine Antwort ein.");return;}pr();});
+  if(S.ans[k])pr();w.appendChild(d);});
+ var kb=h("button",{type:"button",cls:"btn link"},"Ich habe kein Buch");kb.addEventListener("click",function(){toast("Frag deine Lehrkraft nach einem Buch.");});w.appendChild(kb);return w;}
+/* Meinung ankreuzen (Aufgabe 1) */
+function wahl(b,w){w.appendChild(h("div",{cls:"q"},b.q));var box=h("div",{cls:"opts wahl"});
+ b.o.forEach(function(o){var ob=h("button",{type:"button",cls:"opt"+(S.sel[b.id]===o?" sel":""),"aria-pressed":S.sel[b.id]===o?"true":"false"},o);ob.addEventListener("click",function(){S.sel[b.id]=o;box.querySelectorAll(".opt").forEach(function(x){x.classList.remove("sel");x.setAttribute("aria-pressed","false");});ob.classList.add("sel");ob.setAttribute("aria-pressed","true");S.ans[b.id]={p:1,m:1};upd();});box.appendChild(ob);});
+ w.appendChild(box);w.appendChild(h("p",{cls:"klein"},"Hier gibt es kein Richtig oder Falsch. Du kannst deine Wahl noch ändern."));return w;}
+/* Vorhersage (keine Bewertung) */
+function vorher(b,w){w.className="vorher";w.appendChild(h("div",{cls:"q"},"Was schätzt du? "+b.q));var box=h("div",{cls:"opts wahl"});var out=h("div");
+ function zeig(){out.innerHTML='<div class="fb neu"><b>Auflösung:</b> '+b.aufl+'</div>';}
+ b.o.forEach(function(o,i){var ob=h("button",{type:"button",cls:"opt"+(S.sel[b.id]===i?" sel":""),"aria-pressed":S.sel[b.id]===i?"true":"false"},o);ob.addEventListener("click",function(){S.sel[b.id]=i;box.querySelectorAll(".opt").forEach(function(x){x.classList.remove("sel");x.setAttribute("aria-pressed","false");});ob.classList.add("sel");ob.setAttribute("aria-pressed","true");S.ans[b.id]={p:1,m:1};zeig();upd();});box.appendChild(ob);});
+ w.appendChild(box);w.appendChild(h("p",{cls:"klein"},"Tippe auf ein Feld. Schätzen kostet keine Punkte."));w.appendChild(out);if(S.ans[b.id])zeig();return w;}
+/* Zeitreise-Regler */
+function zeitregler(b,w){w.className="regler";var v=S.inp[b.id]?+S.inp[b.id]:b.min;
+ w.innerHTML='<label class="q" for="rg'+b.id+'">'+b.q+'</label><div class="rgwert"><span id="rj'+b.id+'"></span></div><input type="range" id="rg'+b.id+'" min="'+b.min+'" max="'+b.max+'" step="1" value="'+v+'"><div class="rgskala"><span>'+b.min+'</span><span>'+b.max+'</span></div><div class="rgaus" id="ra'+b.id+'" aria-live="polite"></div><p class="klein">Vereinfachte Darstellung nach Buch S. 262, M1.</p>';
+ var inp=w.querySelector("input");function zeig(){var j=+inp.value;w.querySelector("#rj"+b.id).textContent="Jahr "+j;var p=null;b.phasen.forEach(function(ph){if(j>=ph.ab)p=ph;});w.querySelector("#ra"+b.id).innerHTML=p?p.html:b.vor;}
+ inp.addEventListener("input",function(){S.inp[b.id]=inp.value;zeig();if(!S.ans[b.id]){S.ans[b.id]={p:1,m:1};upd();}else save();});zeig();return w;}
+/* ---------- Check-Station ---------- */
+function checkStation(b,w){var ck=S[b.ck];var wrap=h("div",{cls:"checkst"});w.appendChild(wrap);var lab=CK2<0?"CHECK":(b.ck==="check1"?"CHECK 1":"CHECK 2");
+ wrap.innerHTML='<div class="cklabel">'+HAKEN+lab+'</div><ol class="drei"><li>'+b.form+'</li><li>Prüf deinen Satz mit den drei Fragen.</li><li>Das Ergebnis zeigt die Ampel: Grün: Arbeite weiter. Rot: Arbeite auch weiter. Deine Lehrkraft sieht den roten Rahmen und kommt zu dir.</li></ol><div class="geruest">'+b.geruest+' <span class="klein">Du kannst auch eigene Sätze schreiben.</span></div>';
+ var go1=h("button",{type:"button",cls:"btn"},"Steht in meiner GL-Mappe");wrap.appendChild(go1);var area=h("div");wrap.appendChild(area);
+ go1.addEventListener("click",function(){ck.satz=1;save();ask();});
+ function ask(){go1.style.display="none";area.innerHTML="";var qs=shuf(b.diag.map(function(v){return v[Math.floor(Math.random()*v.length)];}));var sel={};
+  qs.forEach(function(q,qi){var d=h("div");d.appendChild(h("div",{cls:"q"},(qi+1)+". "+q.q));var ob=h("div",{cls:"opts"});shuf(q.o.map(function(t,i){return {t:t,i:i};})).forEach(function(o){var bt=h("button",{type:"button",cls:"opt"},o.t);bt.dataset.r=o.i===0?"1":"0";bt.addEventListener("click",function(){sel[qi]=o.i;ob.querySelectorAll(".opt").forEach(function(x){x.classList.remove("sel");});bt.classList.add("sel");});ob.appendChild(bt);});d.appendChild(ob);area.appendChild(d);});
+  var pr=h("button",{type:"button",cls:"btn"},"Prüfen");area.appendChild(pr);
+  pr.addEventListener("click",function(){if(Object.keys(sel).length<3){toast("Beantworte alle drei Fragen.");return;}var wrong=[];qs.forEach(function(q,qi){if(sel[qi]!==0)wrong.push(q);});
+   if(!wrong.length){ck.state="gruen";ck.done=true;S.help=false;upd();area.innerHTML='<div class="fb ok"><b>✓ Check geschafft.</b> Dein Rahmen ist grün. Mach jetzt den ZEIGEN-Kasten unten.</div>'+muster();zb();vollbild("gruen");return;}
+   ck.tries++;save();
+   if(ck.tries>=2&&ck.state!=="gruen"){ck.state="rot";ck.done=true;upd();area.innerHTML='<div class="fb no"><b>?</b> '+wrong.map(function(q){return q.h;}).join(" ")+' Arbeite weiter. Deine Lehrkraft sieht den roten Rahmen und kommt zu dir. Danach beantwortest du hier neue Fragen.</div>'+muster();var nb=h("button",{type:"button",cls:"btn sec"},"Neue Fragen (nach der Hilfe)");nb.addEventListener("click",ask);area.appendChild(nb);zb();vollbild("rot");return;}
+   area.innerHTML='<div class="fb no"><b>Noch nicht ganz.</b> '+wrong.map(function(q){return q.h;}).join(" ")+' In 20 Sekunden bekommst du neue Fragen.</div>';var n=20;var cd=h("div",{cls:"klein"},"Noch "+n+" Sekunden");area.appendChild(cd);var tm=setInterval(function(){n--;cd.textContent="Noch "+n+" Sekunden";if(n<=0){clearInterval(tm);ask();}},1000);});}
+ function muster(){return '<div class="muster"><b>Mustersatz zum Vergleichen:</b> '+b.muster+'</div>';}
+ var zw=h("div");w.appendChild(zw);zeigenBox("Leg deine GL-Mappe aufgeschlagen an den Tischrand. Melde dich kurz, dann arbeite weiter. Deine Lehrkraft kommt zu dir.",b.ck,null,zw);
+ function zb(){if(zw.zbt){zw.zbt.disabled=false;var hn=zw.querySelector("p.klein");if(hn)hn.remove();}}
+ if(ck.state==="gruen"){go1.style.display="none";area.innerHTML='<div class="fb ok"><b>✓ Check geschafft.</b> '+"Die Zusatzaufgaben sind offen."+'</div>'+muster();}
+ else if(ck.state==="rot"){go1.style.display="none";area.innerHTML='<div class="fb no"><b>?</b> Arbeite weiter. Deine Lehrkraft kommt zu dir.</div>'+muster();var nb=h("button",{type:"button",cls:"btn sec"},"Neue Fragen (nach der Hilfe)");nb.addEventListener("click",ask);area.appendChild(nb);}
+ else if(ck.satz)ask();
+ if(ck.done){w.appendChild(h("p",{cls:"klein"},"Danach geht es mit „Weiter“ zu den Zusatzaufgaben für Schnelle. Das Abschlussquiz erreichst du von dort jederzeit mit dem Knopf „Weiter zum Abschlussquiz“."));if(C.next){w.appendChild(h("div",{cls:"teilwechsel"},C.next.hinweis+'<br><a class="btn weiterlink" href="'+C.next.url+'">'+C.next.txt+'</a>'));}}
+ return w;}
+/* ---------- Ergebnis ---------- */
+function stufe(p){return p>=85?["A","Sicher"]:p>=65?["B","Gut, kleine Lücken"]:p>=40?["C","Teilweise – wiederholen"]:["D","Noch unsicher – noch einmal üben"];}
+var QIDS=[];ST[QZ].blocks.forEach(function(b){if(b.type==="mc")QIDS.push(b.id);});
+function quizVoll(){return QIDS.every(function(i){return S.ans[i];});}
+function result(w){var box=h("div");w.appendChild(box);
+ function zeichne(){if(!quizVoll()){box.innerHTML='<p class="klein">Beantworte alle '+QIDS.length+' Fragen. Dann erscheint hier dein Ergebnis.</p>';return;}
+  var P=0,P2=0;QIDS.forEach(function(k){var f=S.first[k];if(!f)return;P+=f.p;P2+=(S.ans[k]||f).p;});
+  var tot=QIDS.length;var pc=Math.round(P/tot*100);var s=stufe(pc);
+  var html='<div class="erg"><h2 style="margin-top:6px">Dein Ergebnis</h2><div class="stz s'+s[0]+'"><span class="stempel">'+s[0]+'</span><div><div style="font-size:22px;font-weight:700">Stufe '+s[0]+': '+s[1]+'</div><div>1. Versuch: '+P+' von '+tot+' Punkten ('+pc+' %) – die Stufe gilt für den 1. Versuch</div>'+(P2>P?'<div><b>Nach Verbesserung: '+P2+' von '+tot+' Punkten.</b> Du hast dich um '+(P2-P)+(P2-P===1?' Punkt':' Punkte')+' verbessert.</div>':'')+'</div></div>';
+  html+='<p class="klein">Stufe und Punkte gelten für die '+tot+' Quizfragen im ersten Versuch. Die Häkchen zeigen, wie sicher du in den einzelnen Aufgaben warst.</p><ul class="per">';C.etappen.forEach(function(e){var n=haken(e.k);var v=etW(e.k);html+='<li><b>'+e.n+'</b> · '+(n==null?"noch offen":kreis(n>0)+kreis(n>1)+kreis(n>2))+' · '+v[0]+' von '+etMax(e.k)+(n!=null&&n<3?' – sieh dir noch einmal '+e.wo+' an':'')+'</li>';});html+='</ul>';
+  html+='<h3 class="ast">Dein Arbeitsstand</h3>'+torte();
+  if(s[0]==="A")html+='<p>Das sitzt. Bei den Zusatzaufgaben für Schnelle kannst du weiterarbeiten.</p>';if(C.next)html+='<p><a class="btn weiterlink" href="'+C.next.url+'">'+C.next.txt+'</a></p>';
+  html+='<div class="mappe done"><div class="mk">'+MAPPE+'<span>In deine GL-Mappe</span></div><div class="mq">Schreib in deine GL-Mappe unter deinen Check: Quiz: '+P+' von '+tot+' Punkten, Stufe '+s[0]+'.</div></div><p class="klein">Fertig? Schließe zum Schluss diesen Tab.</p></div>';
+  box.innerHTML=html;var fx=h("button",{type:"button",cls:"btn sec",style:"margin-top:12px"},"Fehler verbessern");fx.addEventListener("click",fehler);box.querySelector(".erg").appendChild(fx);}
+ zeichne();result.re=zeichne;return w;}
+function torte(){var first=0,verb=0,beitr=0,offen=0;UNITS.forEach(function(u){if(u.kind!=="auf"){if(unitDone(u))beitr++;else offen++;return;}var f=S.first[u.id],a=S.ans[u.id];if(!a){offen++;return;}if(!f){beitr++;return;}if(f.p===f.m)first++;else if(a.p===a.m)verb++;else offen++;});
+ var parts=[["Im ersten Versuch richtig",first,C.tf[0],"none"],["Nach „Fehler verbessern“ richtig",verb,C.tf[1],"url(#str)"],["Erledigte Buch- und Mappenbeiträge",beitr,C.tf[2],"url(#pkt)"],["Noch offen oder noch falsch",offen,"#FFFFFF","none"]];var tot=first+verb+beitr+offen;var a0=-Math.PI/2;
+ var svg='<svg width="180" height="180" viewBox="-1 -1 2 2" role="img" aria-label="Arbeitsstand: '+parts.map(function(p){return p[0]+" "+p[1];}).join(", ")+'"><defs><pattern id="str" width=".12" height=".12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width=".12" height=".12" fill="'+C.tf[1]+'"/><rect width=".05" height=".12" fill="'+C.tf[3]+'"/></pattern><pattern id="pkt" width=".14" height=".14" patternUnits="userSpaceOnUse"><rect width=".14" height=".14" fill="'+C.tf[2]+'"/><circle cx=".07" cy=".07" r=".03" fill="'+C.tf[3]+'"/></pattern></defs>';
+ parts.forEach(function(p){if(!p[1])return;var a1=a0+p[1]/tot*2*Math.PI;var big=a1-a0>Math.PI?1:0;var d=p[1]===tot?'M0 -0.98 A0.98 0.98 0 1 1 -0.001 -0.98Z':'M0 0 L'+Math.cos(a0)*.98+' '+Math.sin(a0)*.98+' A.98 .98 0 '+big+' 1 '+Math.cos(a1)*.98+' '+Math.sin(a1)*.98+'Z';svg+='<path d="'+d+'" fill="'+(p[3]!=="none"?p[3]:p[2])+'" stroke="#17202B" stroke-width=".015"/>';a0=a1;});
+ svg+='</svg>';var leg='<ul class="leg">';parts.forEach(function(p){leg+='<li><span class="sw" style="background:'+p[2]+(p[3]==="url(#str)"?";background-image:repeating-linear-gradient(45deg,"+C.tf[3]+" 0 4px,"+C.tf[1]+" 4px 9px)":p[3]==="url(#pkt)"?";background-image:radial-gradient("+C.tf[3]+" 2px,transparent 2.5px);background-size:8px 8px":"")+'"></span>'+p[0]+': '+p[1]+(p[1]===1?' Aufgabe':' Aufgaben')+'</li>';});leg+='</ul>';
+ return '<div class="torte">'+svg+leg+'</div>';}
+function fehler(){for(var i=0;i<ST.length;i++){var bad=false;UNITS.forEach(function(u){if(u.s===i&&u.kind==="auf"&&S.ans[u.id]&&S.ans[u.id].p<S.ans[u.id].m)bad=true;});if(bad){go(i);toast(i===QZ?"Tippe bei den markierten Fragen eine andere Antwort an und prüfe neu.":"Bearbeite die markierten Aufgaben noch einmal. Danach zurück zum Abschlussquiz.");return;}}toast("Alles richtig. Es gibt nichts zu verbessern.");}
+var _upd=upd;upd=function(){_upd();if(result.re&&S.st===QZ)result.re();};
+/* Start */
+document.addEventListener("touchstart",function(){},{passive:true});
+$("#nein").addEventListener("click",function(){$("#frage").className="dlg";});
+$("#ja").addEventListener("click",function(){S=fresh();save();$("#frage").className="dlg";render();window.scrollTo(0,0);});
+if(!store){var sw=$("#speicher");if(sw)sw.style.display="block";}
+render();
+})();
+</script>
+
+
+</body></html>
